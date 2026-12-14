@@ -1,1262 +1,1501 @@
 {
  "titulo": "DonaTrack · entrega final · Grupo 5",
- "largo": 1460.06,
+ "largo": 1906.62,
  "palabras_por_seg": 2.8,
  "tramos": [
   {
    "id": "t01-tade",
    "persona": "Tade",
-   "tema": "El problema y la arquitectura",
+   "tema": "El problema, los requerimientos y la arquitectura",
    "parte": "Apertura",
    "inicio_video": 0,
-   "largo": 233.68,
+   "largo": 198.4,
    "escenas": [
     {
      "id": "titulo",
      "inicio": 0,
-     "largo": 6.5
-    },
-    {
-     "id": "problema",
-     "inicio": 6.18,
-     "largo": 39.5
-    },
-    {
-     "id": "parte-1",
-     "inicio": 45.28,
-     "largo": 10
-    },
-    {
-     "id": "requerimientos",
-     "inicio": 54.96,
-     "largo": 49
-    },
-    {
-     "id": "arquitectura",
-     "inicio": 103.64,
-     "largo": 43
-    },
-    {
-     "id": "datos",
-     "inicio": 146.32,
      "largo": 21.5
     },
     {
-     "id": "decision-bases",
-     "inicio": 167.5,
-     "largo": 42
+     "id": "problema",
+     "inicio": 21.18,
+     "largo": 40
     },
     {
-     "id": "codigo-bases",
-     "inicio": 209.18,
-     "largo": 24.5
+     "id": "requerimientos",
+     "inicio": 60.86,
+     "largo": 51
+    },
+    {
+     "id": "casos-de-uso",
+     "inicio": 111.54,
+     "largo": 22
+    },
+    {
+     "id": "casos-de-uso-2",
+     "inicio": 133.22,
+     "largo": 21
+    },
+    {
+     "id": "arquitectura",
+     "inicio": 153.9,
+     "largo": 44.5
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 6.5,
-     "dice": "Hola, soy Tade, del grupo cinco de Diseño de Sistemas. Les presentamos DonaTrack.",
-     "pantalla": ""
+     "dur": 13,
+     "dice": "Somos el grupo cinco de Diseño de Sistemas, y este es DonaTrack. Es una plataforma para que las donaciones lleguen a quien las necesita y se puedan seguir hasta su entrega.",
+     "pantalla": "Somos el grupo cinco de Diseño de Sistemas, y este es DonaTrack"
     },
     {
-     "inicio": 6.18,
+     "inicio": 13,
+     "dur": 8.5,
+     "dice": "En el video, cada uno cuenta la parte del sistema en la que trabajó, siguiendo el camino de una donación.",
+     "pantalla": "En el video, cada uno cuenta la parte del sistema en la…"
+    },
+    {
+     "inicio": 21.18,
      "dur": 9,
-     "dice": "Pensemos en una donación cualquiera. Alguien junta leche y cacao en su edificio y quiere que llegue a un comedor del barrio.",
-     "pantalla": "Una donación cualquiera: leche y cacao para un comedor"
+     "dice": "Pensemos en una donación cualquiera: alguien junta leche y cacao en su edificio y quiere que llegue a un comedor del barrio.",
+     "pantalla": "Pensemos en una donación cualquiera"
     },
     {
-     "inicio": 15.18,
-     "dur": 9.5,
-     "dice": "En el camino intervienen varios: quien dona, la organización que recibe, quien arma la ruta y el camión que la lleva.",
-     "pantalla": "En el camino intervienen muchas manos"
+     "inicio": 30.18,
+     "dur": 10,
+     "dice": "En el camino intervienen varios, entre quien dona, la organización que recibe, quien arma la ruta y el camión que la lleva.",
+     "pantalla": "En el camino intervienen varios, entre quien dona, la organización que recibe,…"
     },
     {
-     "inicio": 24.68,
+     "inicio": 40.18,
      "dur": 10.5,
-     "dice": "Si nadie sabe en qué paso está la donación, se pierde, se duplica o llega tarde. Y quien donó no se entera de nada.",
-     "pantalla": "Sin seguimiento, se pierde, se duplica o llega tarde"
+     "dice": "Si nadie sabe en qué paso está, la donación se pierde, se duplica o llega tarde, y quien donó no se entera de nada.",
+     "pantalla": "Si nadie sabe en qué paso está, la donación se pierde, se…"
     },
     {
-     "inicio": 35.18,
+     "inicio": 50.68,
      "dur": 10.5,
      "dice": "DonaTrack ordena ese recorrido: registra cada donación, la asigna a una necesidad, planifica la entrega y avisa a cada uno cuando algo cambia.",
-     "pantalla": "DonaTrack registra, asigna, planifica y «avisa»"
+     "pantalla": "DonaTrack ordena ese recorrido"
     },
     {
-     "inicio": 45.28,
+     "inicio": 60.86,
+     "dur": 17.5,
+     "dice": "Lo usan cuatro tipos de persona. Un visitante sin cuenta ve las entregas y las necesidades, y el donante dona y sigue sus entregas. La organización publica lo que le falta y confirma lo que recibe, y la administración registra, aprueba y asigna.",
+     "pantalla": "Lo usan cuatro tipos de persona"
+    },
+    {
+     "inicio": 78.36,
+     "dur": 19,
+     "dice": "Los atributos de calidad que más pesaron fueron dos. La confiabilidad, para que ningún aviso se pierda ni se repita, y la seguridad, para que cada uno vea solo lo suyo. También la disponibilidad, para seguir andando si se cae una copia, y la trazabilidad de cada pedido.",
+     "pantalla": "Los atributos de calidad que más pesaron fueron dos"
+    },
+    {
+     "inicio": 97.36,
+     "dur": 14.5,
+     "dice": "Está hecho en Java con Spring Boot, con los datos en PostgreSQL y MongoDB y los mensajes por RabbitMQ. Las cuentas las maneja Keycloak, y todo corre en contenedores Docker, del desarrollo a la nube.",
+     "pantalla": "Está hecho en Java con Spring Boot, con los datos en PostgreSQL…"
+    },
+    {
+     "inicio": 111.54,
+     "dur": 13.5,
+     "dice": "Los casos de uso los separamos en dos diagramas. En este están el visitante y el donante, y sin cuenta ya se pueden ver las entregas con su mapa, recorrer las organizaciones y registrarse.",
+     "pantalla": "Los casos de uso los separamos en dos diagramas"
+    },
+    {
+     "inicio": 125.04,
+     "dur": 8.5,
+     "dice": "Con cuenta, el donante consulta sus donaciones, sigue sus entregas, lee sus avisos y mira sus misiones e insignias.",
+     "pantalla": "Con cuenta, el donante consulta sus donaciones, sigue sus entregas, lee sus…"
+    },
+    {
+     "inicio": 133.22,
+     "dur": 11,
+     "dice": "En el segundo están la organización y la administración. La organización publica sus necesidades, sigue las entregas que va a recibir y confirma la recepción con fotos.",
+     "pantalla": "En el segundo están la organización y la administración"
+    },
+    {
+     "inicio": 144.22,
      "dur": 10,
-     "dice": "El video tiene tres partes: primero el diseño, después una demo que sigue una donación de punta a punta, y al final el código.",
-     "pantalla": ""
+     "dice": "La administración registra las donaciones, importa donantes desde un archivo, aprueba las propuestas de asignación y las organizaciones nuevas, y administra los camiones.",
+     "pantalla": "La administración registra las donaciones, importa donantes desde un archivo, aprue…"
     },
     {
-     "inicio": 54.96,
-     "dur": 16.5,
-     "dice": "Primero, quién lo usa. Un visitante sin cuenta ve las entregas y las necesidades. El donante dona y sigue sus entregas. La organización publica lo que le falta y confirma lo que recibe. Y la administración registra, aprueba y asigna.",
-     "pantalla": "Quién lo usa: cuatro tipos de usuario"
+     "inicio": 153.9,
+     "dur": 11,
+     "dice": "La arquitectura es de microservicios, y todo entra por el navegador al cliente liviano, una aplicación web que arma las pantallas en el servidor.",
+     "pantalla": "La arquitectura es de microservicios, y todo entra por el navegador al…"
     },
     {
-     "inicio": 71.46,
-     "dur": 20,
-     "dice": "Lo que más pesó en el diseño: que si un servicio falla, ningún aviso se pierda ni se repita; que cada uno vea solo lo suyo; que el sistema siga si se cae una copia, y poder seguir cada pedido. Cada parte de lo que sigue trata uno de esos.",
-     "pantalla": "Lo que más pesó: cuatro atributos de calidad"
-    },
-    {
-     "inicio": 91.46,
-     "dur": 12.5,
-     "dice": "Está hecho en Java con Spring Boot. Los datos van en PostgreSQL y MongoDB, los mensajes por RabbitMQ, y las cuentas las maneja Keycloak. Todo corre en contenedores Docker.",
-     "pantalla": "El stack: Java 21 y Spring Boot, en Docker"
-    },
-    {
-     "inicio": 103.64,
-     "dur": 10,
-     "dice": "Así está armado. Todo entra por el navegador al cliente liviano, una aplicación web que arma las pantallas en el servidor.",
-     "pantalla": "Todo entra por el navegador al Cliente Liviano"
-    },
-    {
-     "inicio": 113.64,
+     "inicio": 164.9,
      "dur": 10.5,
-     "dice": "El cliente no habla con los servicios directamente. Todo pedido a un servicio pasa por el gateway, la única puerta hacia ellos.",
-     "pantalla": "El API Gateway es la única puerta a los servicios"
+     "dice": "El cliente nunca habla directo con los servicios: todo pedido pasa por el API Gateway, que es la única puerta hacia ellos.",
+     "pantalla": "El cliente nunca habla directo con los servicios"
     },
     {
-     "inicio": 124.14,
-     "dur": 9.5,
-     "dice": "Quién es cada uno lo resuelve Keycloak: inicia la sesión y firma un token con los roles de la cuenta.",
-     "pantalla": "Keycloak inicia la sesión y firma el token"
+     "inicio": 175.4,
+     "dur": 10,
+     "dice": "Quién es cada uno lo resuelve Keycloak, que inicia la sesión y firma un token con los roles de la cuenta.",
+     "pantalla": "Quién es cada uno lo resuelve Keycloak, que inicia la sesión y…"
     },
     {
-     "inicio": 133.64,
+     "inicio": 185.4,
      "dur": 13,
      "dice": "Detrás del gateway hay cuatro servicios, uno por parte del negocio. Donaciones registra y asigna, Logística planifica las entregas, Incentivos premia a quien dona con misiones, y Notificaciones avisa.",
-     "pantalla": "Cuatro servicios, uno por parte del negocio"
-    },
-    {
-     "inicio": 146.32,
-     "dur": 12,
-     "dice": "Entre servicios la comunicación es asincrónica, por RabbitMQ: si uno está caído, el aviso lo espera en una cola. Solo el pedido del navegador es sincrónico.",
-     "pantalla": "Entre servicios, comunicación asincrónica por RabbitMQ"
-    },
-    {
-     "inicio": 158.32,
-     "dur": 9.5,
-     "dice": "Y cada servicio guarda sus datos en su propia base: Donaciones, Incentivos y Notificaciones en PostgreSQL, y Logística en MongoDB.",
-     "pantalla": "Tres bases en PostgreSQL y Logística en MongoDB"
-    },
-    {
-     "inicio": 167.5,
-     "dur": 13,
-     "dice": "Al principio no era así. Teníamos una sola base con un esquema por servicio. Funcionaba, pero un permiso mal puesto alcanzaba para que un servicio leyera las tablas de otro.",
-     "pantalla": "Antes: una sola base, un esquema por servicio"
-    },
-    {
-     "inicio": 180.5,
-     "dur": 10.5,
-     "dice": "Pasamos a una base por servicio en el mismo motor. PostgreSQL no cruza consultas entre bases, y cada base acepta solo a su dueño.",
-     "pantalla": "Ahora: una base por servicio, en el mismo motor"
-    },
-    {
-     "inicio": 191,
-     "dur": 9.5,
-     "dice": "Descartamos un motor por servicio: aísla más, pero suma unos doscientos megas por motor a un sistema que ya era pesado.",
-     "pantalla": "Un motor por servicio: más aislamiento, mucha más memoria"
-    },
-    {
-     "inicio": 200.5,
-     "dur": 9,
-     "dice": "El costo es que sigue habiendo un solo motor. Si se cae, se caen todas las bases. Para este alcance, lo aceptamos.",
-     "pantalla": "El costo: un solo motor para todas las bases"
-    },
-    {
-     "inicio": 209.18,
-     "dur": 15,
-     "dice": "En el script que crea las bases se ve: una base por servicio con su dueño, más las de Keycloak y el cliente liviano. Logística tiene su base reservada, pero en el despliegue usa MongoDB.",
-     "pantalla": "Una base por servicio, con su dueño"
-    },
-    {
-     "inicio": 224.18,
-     "dur": 9.5,
-     "dice": "Y al resto se le quita el permiso de conectarse. Nico sigue con cómo se avisan los servicios entre sí.",
-     "pantalla": "Nadie más se puede conectar"
+     "pantalla": "Detrás del gateway hay cuatro servicios, uno por parte del negocio"
     }
    ]
   },
   {
-   "id": "t02-nico",
-   "persona": "Nico",
-   "tema": "Mensajería: que nada se pierda ni se repita",
-   "parte": "Diseño",
-   "inicio_video": 233.36,
-   "largo": 158.9,
+   "id": "t02-ber",
+   "persona": "Ber",
+   "tema": "Comunicación, datos y la puerta de entrada",
+   "parte": "Arquitectura",
+   "inicio_video": 198,
+   "largo": 207.76,
    "escenas": [
     {
-     "id": "persona-nico",
+     "id": "datos",
      "inicio": 0,
-     "largo": 6.5
+     "largo": 23.5
     },
     {
-     "id": "outbox",
-     "inicio": 6.18,
-     "largo": 43
+     "id": "eventos",
+     "inicio": 23.18,
+     "largo": 30
     },
     {
-     "id": "codigo-relay",
-     "inicio": 48.86,
-     "largo": 8.5
-    },
-    {
-     "id": "inbox",
-     "inicio": 57.04,
-     "largo": 42
-    },
-    {
-     "id": "codigo-inbox",
-     "inicio": 98.72,
-     "largo": 9.5
-    },
-    {
-     "id": "broker",
-     "inicio": 107.9,
-     "largo": 51
-    }
-   ],
-   "frases": [
-    {
-     "inicio": 0,
-     "dur": 6.5,
-     "dice": "Soy Nico. Les cuento cómo se comunican los servicios y qué problemas nos trajo.",
-     "pantalla": ""
-    },
-    {
-     "inicio": 6.18,
-     "dur": 8,
-     "dice": "Cuando se aprueba una asignación, Donaciones guarda el cambio y después le avisa a Logística por RabbitMQ.",
-     "pantalla": "Donaciones guarda el cambio y avisa a Logística"
-    },
-    {
-     "inicio": 14.18,
-     "dur": 12,
-     "dice": "El problema está en el medio. Si el servicio se cae justo después de guardar, el aviso no sale nunca y la entrega no se planifica.",
-     "pantalla": "Si se cae entre guardar y avisar, el aviso «se pierde»"
-    },
-    {
-     "inicio": 26.18,
-     "dur": 12,
-     "dice": "Lo resolvimos con una bandeja de salida. El aviso se guarda en una tabla, en la misma transacción que el cambio: o quedan los dos, o ninguno.",
-     "pantalla": "Bandeja de salida: el aviso se guarda en la misma transacción"
-    },
-    {
-     "inicio": 38.18,
-     "dur": 11,
-     "dice": "El costo es consistencia eventual: el aviso puede tardar unos segundos. Y si se publica y algo falla antes de marcarlo, sale dos veces.",
-     "pantalla": "El costo: consistencia eventual y algún aviso repetido"
-    },
-    {
-     "inicio": 48.86,
-     "dur": 8.5,
-     "dice": "Este es el proceso que vacía la bandeja: cada diez segundos toma lo pendiente y lo publica.",
-     "pantalla": "Cada «diez segundos», publica lo pendiente"
-    },
-    {
-     "inicio": 57.04,
-     "dur": 9,
-     "dice": "Eso nos lleva al segundo problema. RabbitMQ entrega cada mensaje por lo menos una vez, no exactamente una.",
-     "pantalla": "Un mismo aviso puede llegar dos veces"
-    },
-    {
-     "inicio": 66.04,
-     "dur": 9.5,
-     "dice": "Si Notificaciones procesa dos veces el mismo aviso, quien donó recibe dos mails. Si lo hace Incentivos, cuenta dos veces la misma donación.",
-     "pantalla": "Dos mails iguales, o la misma donación contada dos veces"
-    },
-    {
-     "inicio": 75.54,
-     "dur": 16,
-     "dice": "Cada mensaje lleva un identificador. En la misma transacción en que lo procesa, el que lo recibe lo anota en una tabla de eventos procesados. Si ya estaba, lo ignora; si el proceso falla, la anotación se deshace.",
-     "pantalla": "Cada aviso se anota antes de procesarlo"
-    },
-    {
-     "inicio": 91.54,
-     "dur": 7.5,
-     "dice": "El costo es una escritura más por cada mensaje y una tabla que crece.",
-     "pantalla": "El costo: una escritura más por mensaje"
-    },
-    {
-     "inicio": 98.72,
-     "dur": 9.5,
-     "dice": "Es una sola consulta. Si la inserción no agrega ninguna fila, el aviso ya se había procesado y se descarta.",
-     "pantalla": "Si la inserción no agrega filas, ya se había procesado"
-    },
-    {
-     "inicio": 107.9,
-     "dur": 8,
-     "dice": "El tercer problema: queríamos poder sumar proveedores de transporte que reciben los pedidos de formas distintas.",
-     "pantalla": "Transportistas que reciben pedidos de formas distintas"
-    },
-    {
-     "inicio": 115.9,
-     "dur": 11,
-     "dice": "Armamos un selector de transportista dentro de Donaciones. Elige el proveedor y le manda el pedido por RabbitMQ o por HTTP, según cuál sea.",
-     "pantalla": "Un selector de transportista elige y manda el pedido"
-    },
-    {
-     "inicio": 126.9,
-     "dur": 10.5,
-     "dice": "Por RabbitMQ, el envío espera el acuse. Si el mensaje no llega a ninguna cola, vuelve, y se prueba con el siguiente proveedor.",
-     "pantalla": "Si no llega a ninguna cola, prueba con «el siguiente»"
-    },
-    {
-     "inicio": 137.4,
-     "dur": 9.5,
-     "dice": "Si la respuesta no llega a tiempo, no sabemos si llegó. Entonces reintenta con el mismo proveedor, y el que recibe descarta el repetido.",
-     "pantalla": "Si no hay respuesta a tiempo, reintenta con el mismo"
-    },
-    {
-     "inicio": 146.9,
-     "dur": 12,
-     "dice": "Lo que pagamos: un pedido que sigue dudoso después de varios intentos queda como fallido y alguien lo revisa a mano. Miri sigue con la seguridad.",
-     "pantalla": "Lo dudoso queda fallido y se «revisa a mano»"
-    }
-   ]
-  },
-  {
-   "id": "t03-miri",
-   "persona": "Miri",
-   "tema": "Seguridad y la puerta de entrada",
-   "parte": "Diseño",
-   "inicio_video": 391.94,
-   "largo": 117.22,
-   "escenas": [
-    {
-     "id": "persona-miri",
-     "inicio": 0,
-     "largo": 6
-    },
-    {
-     "id": "sesion",
-     "inicio": 5.68,
-     "largo": 45.5
-    },
-    {
-     "id": "codigo-humo",
-     "inicio": 50.86,
-     "largo": 13.5
-    },
-    {
-     "id": "limite",
-     "inicio": 64.04,
+     "id": "decision-bases",
+     "inicio": 52.86,
      "largo": 42.5
     },
     {
+     "id": "codigo-bases",
+     "inicio": 95.04,
+     "largo": 19
+    },
+    {
+     "id": "limite",
+     "inicio": 113.72,
+     "largo": 47.5
+    },
+    {
      "id": "codigo-limite",
-     "inicio": 106.22,
-     "largo": 11
+     "inicio": 160.9,
+     "largo": 9.5
+    },
+    {
+     "id": "traza",
+     "inicio": 170.08,
+     "largo": 28.5
+    },
+    {
+     "id": "codigo-traza",
+     "inicio": 198.26,
+     "largo": 9.5
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 6,
-     "dice": "Soy Miri. Me toca la seguridad y la puerta de entrada al sistema.",
-     "pantalla": ""
+     "dur": 14,
+     "dice": "Entre los servicios la comunicación es asincrónica, por RabbitMQ, así que si uno está caído, el aviso lo espera en una cola. Lo único sincrónico es el pedido que llega del navegador.",
+     "pantalla": "Entre los servicios la comunicación es asincrónica, por RabbitMQ, así que si…"
     },
     {
-     "inicio": 5.68,
-     "dur": 9,
-     "dice": "Hay cuatro tipos de cuenta que entran al sistema: donante, organización, administración y los propios servicios. Cada una puede hacer cosas distintas.",
-     "pantalla": "Donante, organización, administración y servicios"
+     "inicio": 14,
+     "dur": 9.5,
+     "dice": "Y cada servicio guarda sus datos en su propia base: Donaciones, Incentivos y Notificaciones en PostgreSQL, y Logística en MongoDB.",
+     "pantalla": "Y cada servicio guarda sus datos en su propia base"
     },
     {
-     "inicio": 14.68,
+     "inicio": 23.18,
      "dur": 10,
-     "dice": "Para no programar el ingreso en cada servicio, la identidad la maneja Keycloak. El cliente liviano inicia la sesión con él.",
-     "pantalla": "La identidad la maneja Keycloak"
+     "dice": "Lo que viaja por RabbitMQ son eventos. Cada paso de una donación sale como un evento, cuando se asigna, cuando sale y cuando llega.",
+     "pantalla": "Lo que viaja por RabbitMQ son eventos"
     },
     {
-     "inicio": 24.68,
-     "dur": 7,
-     "dice": "Keycloak devuelve un token firmado con los roles, y cada pedido lleva ese token.",
-     "pantalla": "Un token firmado con los roles viaja en cada pedido"
+     "inicio": 33.18,
+     "dur": 7.5,
+     "dice": "Notificaciones los escucha para escribirle al donante, e Incentivos para contar las donaciones de sus misiones.",
+     "pantalla": "Notificaciones los escucha para escribirle al donante, e Incentivos para contar las…"
     },
     {
-     "inicio": 31.68,
-     "dur": 10.5,
-     "dice": "El gateway lo valida primero y cada servicio lo vuelve a validar. Si alguien saltea el gateway, el servicio igual lo rechaza.",
-     "pantalla": "Lo valida el gateway y lo vuelve a validar cada servicio"
+     "inicio": 40.68,
+     "dur": 12.5,
+     "dice": "Cada evento lleva su versión en el nombre, como donación punto asignada punto v1. Así lo podemos cambiar sin romper a quien ya lo escucha, y con eso cuidamos la mantenibilidad.",
+     "pantalla": "Cada evento lleva su versión en el nombre, como donación punto asignada…"
     },
     {
-     "inicio": 42.18,
-     "dur": 9,
-     "dice": "Lo que aceptamos: un poco de trabajo de más en cada pedido, y que sin Keycloak nadie pueda iniciar sesión.",
-     "pantalla": "Lo que aceptamos: sin Keycloak, nadie inicia sesión"
-    },
-    {
-     "inicio": 50.86,
+     "inicio": 52.86,
      "dur": 13.5,
-     "dice": "Lo probamos con un script sobre el despliegue publicado, con la validación encendida. Sin token, cuatrocientos uno. Con administración, doscientos. Con un token válido sin el rol, cuatrocientos tres.",
-     "pantalla": "Publicado: sin token 401, administración 200, sin el rol 403"
+     "dice": "Con las bases no empezamos así. Al principio había una sola base con un esquema por servicio. Pero un permiso mal puesto alcanzaba para que un servicio leyera las tablas de otro.",
+     "pantalla": "Con las bases no empezamos así"
     },
     {
-     "inicio": 64.04,
-     "dur": 10.5,
-     "dice": "El gateway también limita cuántos pedidos puede hacer cada cuenta por minuto. Así un error o un abuso no tira todo el sistema.",
-     "pantalla": "El gateway limita los pedidos por minuto"
+     "inicio": 66.36,
+     "dur": 11.5,
+     "dice": "Entonces pasamos a una base por servicio, en el mismo motor de PostgreSQL, y cada base acepta solo a su dueño. Con esto cuidamos la seguridad.",
+     "pantalla": "Entonces pasamos a una base por servicio, en el mismo motor de…"
     },
     {
-     "inicio": 74.54,
+     "inicio": 77.86,
      "dur": 11,
-     "dice": "El problema apareció con las réplicas. Con dos copias del gateway, si cada una cuenta en su memoria, el límite real es el doble.",
-     "pantalla": "Con dos réplicas, cada una cuenta aparte: el límite se duplica"
+     "dice": "También pensamos en un motor por servicio, que aísla todavía más, pero suma unos doscientos megas por motor a un sistema que ya era pesado.",
+     "pantalla": "También pensamos en un motor por servicio, que aísla todavía más, pero…"
     },
     {
-     "inicio": 85.54,
-     "dur": 10.5,
-     "dice": "Por eso el contador vive en Redis, compartido por todas las copias. Hay un solo cupo, entre por donde entre el pedido.",
-     "pantalla": "El contador vive en «Redis», compartido"
+     "inicio": 88.86,
+     "dur": 6.5,
+     "dice": "Aceptamos que siga habiendo un solo motor: si se cae, se caen todas las bases.",
+     "pantalla": "Aceptamos que siga habiendo un solo motor"
     },
     {
-     "inicio": 96.04,
-     "dur": 10.5,
-     "dice": "A cambio, dependemos de Redis. Si no responde, el gateway deja pasar los pedidos sin contarlos: preferimos eso a cortar el sitio.",
-     "pantalla": "A cambio: si Redis no responde, los pedidos pasan sin contar"
+     "inicio": 95.04,
+     "dur": 12,
+     "dice": "En el script que crea las bases se ve la decisión: una base por servicio con su dueño, más las de Keycloak y el cliente liviano.",
+     "pantalla": "En el script que crea las bases se ve la decisión"
     },
     {
-     "inicio": 106.22,
+     "inicio": 107.04,
+     "dur": 7,
+     "dice": "Y al resto de los usuarios se le quita el permiso de conectarse.",
+     "pantalla": "Y al resto de los usuarios se le quita el permiso de…"
+    },
+    {
+     "inicio": 113.72,
+     "dur": 13,
+     "dice": "En la entrada también decidimos limitar los pedidos. El API Gateway controla cuántos puede hacer cada cuenta por minuto, así un error o un abuso no tira todo el sistema.",
+     "pantalla": "En la entrada también decidimos limitar los pedidos"
+    },
+    {
+     "inicio": 126.72,
+     "dur": 11.5,
+     "dice": "El problema apareció con las réplicas, porque con dos copias del gateway, si cada una cuenta en su memoria, el límite real es el doble.",
+     "pantalla": "El problema apareció con las réplicas, porque con dos copias del gateway,…"
+    },
+    {
+     "inicio": 138.22,
      "dur": 11,
-     "dice": "Son trescientas lecturas y sesenta escrituras por minuto por usuario, y un cupo más chico por dirección. Ber cuenta cómo lo desplegamos.",
-     "pantalla": "300 lecturas y 60 escrituras por minuto por usuario"
+     "dice": "Por eso el contador vive en Redis, compartido por todas las copias, y hay un solo cupo, entre por donde entre el pedido.",
+     "pantalla": "Por eso el contador vive en Redis, compartido por todas las copias,…"
+    },
+    {
+     "inicio": 149.22,
+     "dur": 12,
+     "dice": "Aceptamos depender de Redis. Si no responde, el gateway deja pasar los pedidos sin contarlos, porque preferimos eso antes que cortar el sitio: priorizamos la disponibilidad.",
+     "pantalla": "Aceptamos depender de Redis"
+    },
+    {
+     "inicio": 160.9,
+     "dur": 9.5,
+     "dice": "Quedó en trescientas lecturas y sesenta escrituras por minuto por usuario, más un cupo más chico por dirección.",
+     "pantalla": "Quedó en trescientas lecturas y sesenta escrituras por minuto por usuario, más…"
+    },
+    {
+     "inicio": 170.08,
+     "dur": 9,
+     "dice": "Con tantos servicios, seguir un pedido se volvió difícil, porque un error en Notificaciones podía venir de un clic en el cliente.",
+     "pantalla": "Con tantos servicios, seguir un pedido se volvió difícil, porque un error…"
+    },
+    {
+     "inicio": 179.08,
+     "dur": 11.5,
+     "dice": "Para la trazabilidad, cada pedido lleva un identificador de traza. Lo crea el cliente liviano, lo propaga el gateway y viaja también en los mensajes.",
+     "pantalla": "Para la trazabilidad, cada pedido lleva un identificador de traza"
+    },
+    {
+     "inicio": 190.58,
+     "dur": 8,
+     "dice": "Después, en Grafana, buscamos ese identificador y aparecen juntos los registros del gateway y de Donaciones.",
+     "pantalla": "Después, en Grafana, buscamos ese identificador y aparecen juntos los registros del…"
+    },
+    {
+     "inicio": 198.26,
+     "dur": 9.5,
+     "dice": "En el código del gateway se ve cómo copia ese identificador en el pedido que le manda al servicio.",
+     "pantalla": "En el código del gateway se ve cómo copia ese identificador en…"
     }
    ]
   },
   {
-   "id": "t04-ber",
-   "persona": "Ber",
-   "tema": "Despliegue, réplicas y fallas",
-   "parte": "Diseño",
-   "inicio_video": 508.84,
-   "largo": 157.5,
+   "id": "t03-nico",
+   "persona": "Nico",
+   "tema": "El servicio de Donaciones por dentro",
+   "parte": "Donaciones",
+   "inicio_video": 405.36,
+   "largo": 204.26,
    "escenas": [
     {
-     "id": "persona-ber",
+     "id": "donaciones-paquetes",
      "inicio": 0,
-     "largo": 6.5
+     "largo": 22
     },
     {
-     "id": "swarm",
-     "inicio": 6.18,
-     "largo": 46.5
+     "id": "dominio-donacion",
+     "inicio": 21.68,
+     "largo": 29
     },
     {
-     "id": "caos",
-     "inicio": 52.36,
-     "largo": 24
+     "id": "codigo-estado",
+     "inicio": 50.36,
+     "largo": 20.5
     },
     {
-     "id": "shedlock",
-     "inicio": 76.04,
-     "largo": 30.5
-    },
-    {
-     "id": "codigo-shedlock",
-     "inicio": 106.22,
-     "largo": 7.5
-    },
-    {
-     "id": "azure",
-     "inicio": 113.4,
+     "id": "der-donaciones",
+     "inicio": 70.54,
      "largo": 34.5
     },
     {
-     "id": "parte-2",
-     "inicio": 147.5,
-     "largo": 10
+     "id": "algoritmos",
+     "inicio": 104.72,
+     "largo": 38
+    },
+    {
+     "id": "codigo-algoritmo",
+     "inicio": 142.4,
+     "largo": 12.5
+    },
+    {
+     "id": "outbox",
+     "inicio": 154.58,
+     "largo": 41.5
+    },
+    {
+     "id": "codigo-relay",
+     "inicio": 195.76,
+     "largo": 8.5
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 6.5,
-     "dice": "Soy Ber. Les cuento cómo lo desplegamos y qué pasa cuando algo se cae.",
-     "pantalla": ""
-    },
-    {
-     "inicio": 6.18,
-     "dur": 9.5,
-     "dice": "Queríamos más disponibilidad: varias copias de cada servicio, para que si una se cae otra siga atendiendo. La pregunta era con qué herramienta.",
-     "pantalla": "Más disponibilidad: varias copias de cada servicio"
-    },
-    {
-     "inicio": 15.68,
-     "dur": 9,
-     "dice": "Kubernetes era lo más completo, pero armarlo nos llevaba unos seis días de trabajo que el plan no tenía.",
-     "pantalla": "Kubernetes: lo más completo, unos seis días de trabajo"
-    },
-    {
-     "inicio": 24.68,
      "dur": 11,
-     "dice": "Elegimos Docker Swarm en una sola máquina. Usa los mismos archivos de Compose que ya teníamos y reemplaza solo lo que se cae.",
-     "pantalla": "Docker Swarm en una máquina, con los archivos de siempre"
+     "dice": "El servicio de Donaciones es el más grande, así que lo dividimos en paquetes por tema: donantes, donaciones, necesidades, propuestas, algoritmos de asignación, categorías y beneficiarios.",
+     "pantalla": "El servicio de Donaciones es el más grande, así que lo dividimos…"
     },
     {
-     "inicio": 35.68,
-     "dur": 9,
-     "dice": "Los cuatro servicios, el gateway y el cliente liviano corren con dos réplicas. Las bases, RabbitMQ y Keycloak, con una.",
-     "pantalla": "Servicios, gateway y cliente, con dos réplicas"
+     "inicio": 11,
+     "dur": 11,
+     "dice": "Cada paquete agrupa sus clases, y así el modelo se puede leer de a una parte. Ahora vamos al centro del modelo, que es la donación.",
+     "pantalla": "Cada paquete agrupa sus clases, y así el modelo se puede leer…"
     },
     {
-     "inicio": 44.68,
-     "dur": 8,
-     "dice": "El costo es que es una sola máquina: si se cae la máquina, se cae todo.",
-     "pantalla": "El costo: una sola máquina"
+     "inicio": 21.68,
+     "dur": 11,
+     "dice": "La donación la modelamos como un agregado: tiene sus ítems, y cada ítem es un bien con su cantidad, su estado y su vencimiento.",
+     "pantalla": "La donación la modelamos como un agregado"
     },
     {
-     "inicio": 52.36,
-     "dur": 7.5,
-     "dice": "Lo probamos matando y congelando a propósito réplicas de Incentivos, con un script de caos.",
-     "pantalla": "Réplicas de Incentivos, matadas y congeladas a propósito"
-    },
-    {
-     "inicio": 59.86,
-     "dur": 6,
-     "dice": "Una réplica muerta volvió en veintisiete segundos, sin pedidos fallidos.",
-     "pantalla": "Matada: volvió en «27 s», sin pedidos fallidos"
-    },
-    {
-     "inicio": 65.86,
-     "dur": 10.5,
-     "dice": "Una congelada fue peor: Swarm la sacó a los veintiocho segundos, y en ese rato fallaron cinco pedidos de treinta y cinco.",
-     "pantalla": "Congelada: salió a los 28 s; fallaron 5 de 35 pedidos"
-    },
-    {
-     "inicio": 76.04,
-     "dur": 11.5,
-     "dice": "Las réplicas trajeron un problema nuevo. Hay tareas programadas, como la planificación de entregas de las dos de la mañana. Con dos copias, corrían dos veces.",
-     "pantalla": "Con dos réplicas, cada tarea programada corría «dos veces»"
-    },
-    {
-     "inicio": 87.54,
+     "inicio": 32.68,
      "dur": 10,
-     "dice": "Usamos un candado compartido en MongoDB, con ShedLock. La primera réplica que lo toma hace la tarea; la otra la saltea.",
-     "pantalla": "Un candado compartido en MongoDB: una sola la corre"
+     "dice": "Su estado avanza en un orden fijo, de cargada a normalizada y a segmentada, y cada cambio queda guardado en un historial.",
+     "pantalla": "Su estado avanza en un orden fijo, de cargada a normalizada y…"
+    },
+    {
+     "inicio": 42.68,
+     "dur": 8,
+     "dice": "Además, cada paso registra un evento de dominio, que es lo que después escuchan los otros servicios.",
+     "pantalla": "Además, cada paso registra un evento de dominio, que es lo que…"
+    },
+    {
+     "inicio": 50.36,
+     "dur": 11.5,
+     "dice": "En el código, la propia donación protege sus estados. Por ejemplo, marcarNormalizada solo funciona si la donación está cargada, y si no, tira una excepción.",
+     "pantalla": "En el código, la propia donación protege sus estados"
+    },
+    {
+     "inicio": 61.86,
+     "dur": 9,
+     "dice": "Y todos los cambios pasan por avanzarEstado, que deja el registro en el historial antes de cambiar el estado.",
+     "pantalla": "Y todos los cambios pasan por avanzarEstado, que deja el registro en…"
+    },
+    {
+     "inicio": 70.54,
+     "dur": 12,
+     "dice": "En la base, la donación, sus ítems y el historial de estados van cada uno en su tabla. Se unen por el identificador de la donación.",
+     "pantalla": "En la base, la donación, sus ítems y el historial de estados…"
+    },
+    {
+     "inicio": 82.54,
+     "dur": 11.5,
+     "dice": "Algo que decidimos fue partir cada donación, porque puede traer cosas para distintas necesidades. Entonces, al asignarla, la dividimos en donaciones independientes, cada una para una sola necesidad.",
+     "pantalla": "Algo que decidimos fue partir cada donación, porque puede traer cosas para…"
+    },
+    {
+     "inicio": 94.04,
+     "dur": 11,
+     "dice": "Y como varias personas pueden tocar una donación independiente al mismo tiempo, esa tabla lleva un campo de versión, para que dos cambios no se pisen.",
+     "pantalla": "Y como varias personas pueden tocar una donación independiente al mismo tiempo,…"
+    },
+    {
+     "inicio": 104.72,
+     "dur": 13,
+     "dice": "Para elegir a dónde va cada donación usamos un método plantilla. La clase base recorre las necesidades y arma las propuestas, y cada algoritmo decide el orden y qué donaciones le sirven.",
+     "pantalla": "Para elegir a dónde va cada donación usamos un método plantilla"
+    },
+    {
+     "inicio": 117.72,
+     "dur": 12.5,
+     "dice": "Prioridad a subatendidos pone primero a las organizaciones que menos recibieron en el último trimestre. Compatibilidad semántica, en cambio, prefiere las donaciones cuya descripción comparte más palabras con lo pedido.",
+     "pantalla": "Prioridad a subatendidos pone primero a las organizaciones que menos recibieron en…"
+    },
+    {
+     "inicio": 130.22,
+     "dur": 12.5,
+     "dice": "Un planificador los corre solo, según un horario, y una persona aprueba o rechaza cada propuesta. Sumar un criterio nuevo es sumar una subclase, y con eso cuidamos la extensibilidad.",
+     "pantalla": "Un planificador los corre solo, según un horario, y una persona aprueba…"
+    },
+    {
+     "inicio": 142.4,
+     "dur": 12.5,
+     "dice": "En el código, prioridad a subatendidos redefine un solo paso, ordenarNecesidades, que ordena por cuántas donaciones recibió cada organización, de menor a mayor. Todo lo demás lo hace la clase base.",
+     "pantalla": "En el código, prioridad a subatendidos redefine un solo paso, ordenarNecesidades, q…"
+    },
+    {
+     "inicio": 154.58,
+     "dur": 8,
+     "dice": "Cuando se aprueba una asignación, Donaciones guarda el cambio y después le avisa a Logística por RabbitMQ.",
+     "pantalla": "Cuando se aprueba una asignación, Donaciones guarda el cambio y después le…"
+    },
+    {
+     "inicio": 162.58,
+     "dur": 10,
+     "dice": "Pero si se cae justo entre las dos cosas, el aviso nunca sale, y entonces esa entrega no se planifica nunca.",
+     "pantalla": "Pero si se cae justo entre las dos cosas, el aviso nunca…"
+    },
+    {
+     "inicio": 172.58,
+     "dur": 12,
+     "dice": "Para eso usamos el patrón outbox: el aviso se guarda en una tabla, en la misma transacción que el cambio. Así se guardan los dos o ninguno.",
+     "pantalla": "Para eso usamos el patrón outbox"
+    },
+    {
+     "inicio": 184.58,
+     "dur": 11.5,
+     "dice": "Con esto cuidamos la confiabilidad. Aceptamos que el aviso llegue unos segundos tarde, o que salga dos veces si algo falla justo después de publicarlo.",
+     "pantalla": "Con esto cuidamos la confiabilidad"
+    },
+    {
+     "inicio": 195.76,
+     "dur": 8.5,
+     "dice": "El proceso que vacía esa tabla corre cada diez segundos: toma lo pendiente y lo publica.",
+     "pantalla": "El proceso que vacía esa tabla corre cada diez segundos"
+    }
+   ]
+  },
+  {
+   "id": "t04-belen",
+   "persona": "Belén",
+   "tema": "Necesidades y carga de donantes",
+   "parte": "Necesidades",
+   "inicio_video": 609.22,
+   "largo": 112.54,
+   "escenas": [
+    {
+     "id": "necesidad",
+     "inicio": 0,
+     "largo": 47
+    },
+    {
+     "id": "necesidades",
+     "inicio": 46.68,
+     "largo": 20.5
+    },
+    {
+     "id": "necesidad-publica",
+     "inicio": 66.86,
+     "largo": 13
+    },
+    {
+     "id": "csv",
+     "inicio": 79.54,
+     "largo": 33
+    }
+   ],
+   "frases": [
+    {
+     "inicio": 0,
+     "dur": 11,
+     "dice": "Ahora entramos como el Comedor Los Pibes, una organización de Barracas. Desde su inicio vamos a Necesidades y elegimos publicar una nueva.",
+     "pantalla": "El Comedor Los Pibes publica una necesidad"
+    },
+    {
+     "inicio": 11,
+     "dur": 11.5,
+     "dice": "Primero decimos qué hace falta, no perecederos, cuarenta kilos. Después, cuándo: una sola vez, con fecha límite dentro de tres semanas.",
+     "pantalla": "Cuarenta unidades de no perecederos, una sola vez"
+    },
+    {
+     "inicio": 22.5,
+     "dur": 13.5,
+     "dice": "Y contamos para qué la necesita, leche y cacao para la merienda de los chicos. Al costado se ve cómo la van a leer los donantes.",
+     "pantalla": "El motivo: la merienda de los chicos"
+    },
+    {
+     "inicio": 36,
+     "dur": 11,
+     "dice": "Publicamos, y el sitio confirma que ya la ven los donantes y el catálogo público, sin los datos de contacto del comedor.",
+     "pantalla": "«Publicamos tu necesidad»"
+    },
+    {
+     "inicio": 46.68,
+     "dur": 12.5,
+     "dice": "Por eso una necesidad puede ser de dos tipos. La extraordinaria, como esta, tiene una fecha límite, y la recurrente se repite cada cierto tiempo, por ejemplo cada quince días.",
+     "pantalla": "Por eso una necesidad puede ser de dos tipos"
+    },
+    {
+     "inicio": 59.18,
+     "dur": 8,
+     "dice": "Las dos piden una subcategoría y una cantidad, que es lo que mira después la asignación para proponer.",
+     "pantalla": "Las dos piden una subcategoría y una cantidad, que es lo que…"
+    },
+    {
+     "inicio": 66.86,
+     "dur": 13,
+     "dice": "Lo comprobamos desde la página pública de organizaciones: abrimos el Comedor Los Pibes, y el pedido de leche y cacao ya aparece entre sus necesidades.",
+     "pantalla": "La necesidad ya se ve en la página pública"
+    },
+    {
+     "inicio": 79.54,
+     "dur": 7.5,
+     "dice": "Cuando hay muchos donantes para dar de alta, la administración los carga juntos con un archivo CSV.",
+     "pantalla": "Cuando hay muchos donantes para dar de alta, la administración los carga…"
+    },
+    {
+     "inicio": 87.04,
+     "dur": 10.5,
+     "dice": "El archivo se guarda en el almacenamiento con una clave propia, nunca con el nombre con que llegó, y después se lee fila por fila.",
+     "pantalla": "El archivo se guarda en el almacenamiento con una clave propia, nunca…"
     },
     {
      "inicio": 97.54,
-     "dur": 9,
-     "dice": "Nos cuesta una colección más y decidir cuánto dura cada candado, por si se cae la réplica que lo tiene.",
-     "pantalla": "Nos cuesta una colección y elegir cuánto dura el candado"
-    },
-    {
-     "inicio": 106.22,
-     "dur": 7.5,
-     "dice": "En el código es una anotación arriba de cada tarea, con un nombre único.",
-     "pantalla": "Una anotación con un «nombre único» por tarea"
-    },
-    {
-     "inicio": 113.4,
-     "dur": 8,
-     "dice": "Por último, el sistema es pesado. Con dos réplicas, los topes de memoria suman casi doce gigas.",
-     "pantalla": "Con dos réplicas, los topes suman casi «12 GB»"
-    },
-    {
-     "inicio": 121.4,
-     "dur": 13,
-     "dice": "Lo publicamos en una máquina virtual de Azure de dieciséis gigas, con el plan para estudiantes. Adelante, Caddy pone el https, y las bases guardan sus datos en volúmenes.",
-     "pantalla": "Publicado en Azure: 16 GB, con https y volúmenes"
-    },
-    {
-     "inicio": 134.4,
-     "dur": 13.5,
-     "dice": "Lo que resignamos: RabbitMQ no tiene volumen. La bandeja de salida cubre la caída de un servicio, no la de RabbitMQ: si se reinicia, lo que esperaba en una cola se pierde.",
-     "pantalla": "Lo que resignamos: RabbitMQ sin volumen"
-    },
-    {
-     "inicio": 147.5,
-     "dur": 10,
-     "dice": "Ahora vamos a la demo, que arranca Sofi. Vamos a seguir una donación desde que un comedor la pide hasta que la recibe.",
-     "pantalla": ""
+     "dur": 15,
+     "dice": "Una fila con error no frena la carga: queda listada con su motivo para corregirla. Aceptamos que, si la base falla después de guardar el archivo, quede un archivo suelto, porque entre los dos no hay transacción.",
+     "pantalla": "Una fila con error no frena la carga"
     }
    ]
   },
   {
    "id": "t05-sofi",
    "persona": "Sofi",
-   "tema": "La organización pide, la donante se suma",
-   "parte": "Demo",
-   "inicio_video": 666.02,
-   "largo": 134.72,
+   "tema": "El sitio, la donante y la asignación",
+   "parte": "El sitio",
+   "inicio_video": 721.36,
+   "largo": 230.22,
    "escenas": [
     {
-     "id": "persona-sofi",
+     "id": "sitio",
      "inicio": 0,
-     "largo": 7.5
+     "largo": 44
     },
     {
      "id": "portada",
-     "inicio": 7.18,
-     "largo": 11
-    },
-    {
-     "id": "necesidad",
-     "inicio": 17.86,
-     "largo": 45.5
-    },
-    {
-     "id": "necesidad-publica",
-     "inicio": 63.04,
-     "largo": 11.5
+     "inicio": 43.68,
+     "largo": 12.5
     },
     {
      "id": "alta-donante",
-     "inicio": 74.22,
-     "largo": 60.5
-    }
-   ],
-   "frases": [
-    {
-     "inicio": 0,
-     "dur": 7.5,
-     "dice": "Soy Sofi. Arranco la demo con una organización que pide ayuda y una donante que se suma.",
-     "pantalla": ""
-    },
-    {
-     "inicio": 7.18,
-     "dur": 11,
-     "dice": "Esta es la portada pública. Sin iniciar sesión, cualquiera entiende cómo funciona: llevás tu donación al depósito, el equipo la registra y ves a qué organización va.",
-     "pantalla": "La portada pública, sin iniciar sesión"
-    },
-    {
-     "inicio": 17.86,
-     "dur": 10.5,
-     "dice": "Ahora entramos como el Comedor Los Pibes, de Barracas. Desde su inicio va a Necesidades y elige publicar una nueva.",
-     "pantalla": "El Comedor Los Pibes publica una necesidad"
-    },
-    {
-     "inicio": 28.36,
-     "dur": 13,
-     "dice": "Primero dice qué hace falta: no perecederos, cuarenta kilos. Después, cuándo: una sola vez, con fecha límite dentro de tres semanas. Si fuera algo fijo, podría elegir cada semana.",
-     "pantalla": "Cuarenta unidades de no perecederos, una sola vez"
-    },
-    {
-     "inicio": 41.36,
-     "dur": 12.5,
-     "dice": "Y cuenta para qué la necesita: leche y cacao para la merienda de los chicos. Al costado ve cómo la van a leer los donantes.",
-     "pantalla": "El motivo: la merienda de los chicos"
-    },
-    {
-     "inicio": 53.86,
-     "dur": 9.5,
-     "dice": "Al publicarla, el sitio confirma que ya la ven los donantes y el catálogo público, sin sus datos de contacto.",
-     "pantalla": "«Publicamos tu necesidad»"
-    },
-    {
-     "inicio": 63.04,
-     "dur": 11.5,
-     "dice": "Lo comprobamos desde la página pública de organizaciones: abrimos el Comedor Los Pibes y el pedido de leche y cacao ya aparece entre sus necesidades.",
-     "pantalla": "La necesidad ya se ve en la página pública"
-    },
-    {
-     "inicio": 74.22,
-     "dur": 11.5,
-     "dice": "Del otro lado están quienes donan. Una persona nueva, Valeria, entra a la portada y se suma desde el botón Quiero donar.",
-     "pantalla": "Una persona nueva se suma desde Quiero donar"
-    },
-    {
-     "inicio": 85.72,
-     "dur": 14,
-     "dice": "El registro lo hace Keycloak, no nuestra aplicación: Valeria pone su correo, una clave, su nombre y su apellido. Así la clave nunca pasa por nuestros servicios.",
-     "pantalla": "El registro lo hace Keycloak"
-    },
-    {
-     "inicio": 99.72,
-     "dur": 21,
-     "dice": "Después elige cómo va a participar: como persona donante, como empresa u ONG que dona, o como organización que recibe. Valeria elige persona donante y completa su perfil: nombre, apellido y la aceptación de los términos y la política de privacidad.",
-     "pantalla": "Elige Persona donante y completa su perfil"
-    },
-    {
-     "inicio": 120.72,
-     "dur": 14,
-     "dice": "Y listo, ya es donante: toda cuenta nueva nace con ese rol. Su inicio todavía está vacío, porque no donó nada. Cómo llega una donación a quien la necesita lo cuenta Belén.",
-     "pantalla": "Toda cuenta nueva nace como donante"
-    }
-   ]
-  },
-  {
-   "id": "t06-belen",
-   "persona": "Belén",
-   "tema": "La asignación",
-   "parte": "Demo",
-   "inicio_video": 800.42,
-   "largo": 126.86,
-   "escenas": [
-    {
-     "id": "persona-belen",
-     "inicio": 0,
-     "largo": 7.5
+     "inicio": 55.86,
+     "largo": 61
     },
     {
      "id": "registrar-donacion",
-     "inicio": 7.18,
-     "largo": 53
+     "inicio": 116.54,
+     "largo": 52
     },
     {
      "id": "asignacion",
-     "inicio": 59.86,
-     "largo": 67
+     "inicio": 168.22,
+     "largo": 62
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 7.5,
-     "dice": "Soy Belén, y me toca la asignación: cómo cada donación encuentra a quien la necesita.",
-     "pantalla": ""
+     "dur": 12.5,
+     "dice": "El sitio es un cliente liviano: las páginas se arman en el servidor con Thymeleaf, y htmx cambia solo la parte que hace falta, sin una aplicación aparte en el navegador.",
+     "pantalla": "El sitio es un cliente liviano"
     },
     {
-     "inicio": 7.18,
-     "dur": 10.5,
-     "dice": "Las donaciones las registra la administración cuando llegan al depósito. Entramos como administración, en Donaciones, donde está la lista de todo lo recibido.",
+     "inicio": 12.5,
+     "dur": 15.5,
+     "dice": "Antes de programar dibujamos los bocetos de cada pantalla. Después armamos un sistema visual cerrado, donde los colores, las letras y los espacios salen de un solo archivo. La regla es que ninguna pantalla escriba un color a mano.",
+     "pantalla": "Antes de programar dibujamos los bocetos de cada pantalla"
+    },
+    {
+     "inicio": 28,
+     "dur": 8,
+     "dice": "Así todas las pantallas se ven iguales, aunque las hicimos entre varios, y con eso cuidamos la usabilidad.",
+     "pantalla": "Así todas las pantallas se ven iguales, aunque las hicimos entre varios,…"
+    },
+    {
+     "inicio": 36,
+     "dur": 8,
+     "dice": "Además hay una página de estilos con todos los componentes, y cada pantalla nueva se arma con esos.",
+     "pantalla": "Además hay una página de estilos con todos los componentes, y cada…"
+    },
+    {
+     "inicio": 43.68,
+     "dur": 12.5,
+     "dice": "Esta es la portada pública. Sin iniciar sesión se entiende cómo funciona: llevás tu donación al depósito, el equipo la registra y ves a qué organización va.",
+     "pantalla": "La portada pública, sin iniciar sesión"
+    },
+    {
+     "inicio": 55.86,
+     "dur": 11.5,
+     "dice": "Del otro lado están los que donan. Valeria, una persona nueva, entra a la portada y se suma desde el botón Quiero donar.",
+     "pantalla": "Una persona nueva se suma desde Quiero donar"
+    },
+    {
+     "inicio": 67.36,
+     "dur": 15,
+     "dice": "El registro lo hace Keycloak y no nuestra aplicación. Valeria pone su correo, una clave, su nombre y su apellido, y la clave nunca pasa por nuestros servicios.",
+     "pantalla": "El registro lo hace Keycloak"
+    },
+    {
+     "inicio": 82.36,
+     "dur": 20.5,
+     "dice": "Después elige cómo va a participar: como persona donante, como empresa u ONG que dona, o como organización que recibe. Elige persona donante y completa su perfil, con la aceptación de los términos y la política de privacidad.",
+     "pantalla": "Elige Persona donante y completa su perfil"
+    },
+    {
+     "inicio": 102.86,
+     "dur": 14,
+     "dice": "Y ya es donante, porque toda cuenta nueva nace con ese rol. Su inicio todavía está vacío, porque no donó nada. Cuando le registremos una donación, va a aparecer ahí.",
+     "pantalla": "Toda cuenta nueva nace como donante"
+    },
+    {
+     "inicio": 116.54,
+     "dur": 11.5,
+     "dice": "Ahora entramos como administración, que es quien registra las donaciones cuando llegan al depósito, y vamos a Donaciones, donde está todo lo recibido.",
      "pantalla": "La administración registra lo que se recibe"
     },
     {
-     "inicio": 17.68,
-     "dur": 15,
-     "dice": "Primero, quién dona. Usamos a Lucía Fernández, que ya tenía cuenta, y la buscamos por apellido. Así la donación queda a su nombre y ella la puede seguir.",
+     "inicio": 128.04,
+     "dur": 14.5,
+     "dice": "Primero buscamos quién dona: Lucía Fernández, una donante que ya tenía cuenta. Así la donación queda a su nombre y la puede seguir desde su inicio.",
      "pantalla": "Primero, quién dona: «Lucía Fernández»"
     },
     {
-     "inicio": 32.68,
-     "dur": 19,
-     "dice": "Después, qué dona: doce cajas de leche larga vida. Como es un alimento, lleva su fecha de vencimiento, y el depósito donde queda guardada. Con eso, la asignación sabe qué se puede mandar y hasta cuándo.",
+     "inicio": 142.54,
+     "dur": 18.5,
+     "dice": "Después cargamos qué dona, doce cajas de leche larga vida. Como es un alimento, le ponemos la fecha de vencimiento y el depósito donde queda, que es lo que usa la asignación.",
      "pantalla": "Qué se dona, cuánto y cuándo vence"
     },
     {
-     "inicio": 51.68,
-     "dur": 8.5,
-     "dice": "La donación queda registrada en el Depósito Central, disponible para asignar.",
+     "inicio": 161.04,
+     "dur": 7.5,
+     "dice": "Guardamos, y la donación queda en el Depósito Central, lista para asignar.",
      "pantalla": "«Registraste la donación»"
     },
     {
-     "inicio": 59.86,
-     "dur": 10.5,
-     "dice": "Volvemos al inicio de la administración, donde se ve todo lo que está esperando la decisión de una persona.",
+     "inicio": 168.22,
+     "dur": 9.5,
+     "dice": "Volvemos al inicio de la administración, donde se ve todo lo que espera la decisión de una persona.",
      "pantalla": "La administración ve lo que espera una decisión"
     },
     {
-     "inicio": 70.36,
-     "dur": 9.5,
+     "inicio": 177.72,
+     "dur": 8.5,
      "dice": "La asignación cruza las donaciones disponibles con las necesidades publicadas, y propone a qué organización va cada una.",
      "pantalla": "Cruza donaciones disponibles con necesidades publicadas"
     },
     {
-     "inicio": 79.86,
-     "dur": 7.5,
-     "dice": "Corremos la asignación, que revisa todas las donaciones disponibles de una vez.",
+     "inicio": 186.22,
+     "dur": 10,
+     "dice": "La corremos ahora, sin esperar al horario, y revisa todas las donaciones disponibles de una vez.",
      "pantalla": "«Correr la asignación»"
     },
     {
-     "inicio": 87.36,
+     "inicio": 196.22,
      "dur": 11.5,
-     "dice": "El sistema no decide solo. Deja propuestas, y una persona las revisa antes de aprobarlas. Cada propuesta dice qué donaciones van a qué organización.",
+     "dice": "El sistema no decide solo: deja propuestas, y una persona las revisa antes de aprobarlas. Cada propuesta dice qué donaciones van a qué organización.",
      "pantalla": "No decide sola: deja «propuestas» para revisar"
     },
     {
-     "inicio": 98.86,
-     "dur": 8.5,
-     "dice": "Aprobamos una propuesta. Las que pedían la misma donación pasan a Conflictos, para resolverlas a mano.",
+     "inicio": 207.72,
+     "dur": 10,
+     "dice": "Aprobamos una, y las que pedían la misma donación pasan a Conflictos, para resolverlas a mano.",
      "pantalla": "«Aprobaste la propuesta»"
     },
     {
-     "inicio": 107.36,
-     "dur": 13.5,
-     "dice": "Al aprobarla, Donaciones guarda la asignación y deja el pedido de entrega en la bandeja de salida que contó Nico. Logística lo recibe enseguida, y la donación sale cuando se arme la ruta.",
+     "inicio": 217.72,
+     "dur": 12.5,
+     "dice": "Al aprobarla, Donaciones guarda la asignación y deja el pedido de entrega en el outbox. Así Logística lo recibe enseguida, y la donación sale cuando se arme la ruta.",
      "pantalla": "El pedido de entrega queda en la bandeja de salida"
-    },
-    {
-     "inicio": 120.86,
-     "dur": 6,
-     "dice": "De ahí en adelante sigue Martín, con el camión y la ruta.",
-     "pantalla": "Sigue Logística"
     }
    ]
   },
   {
-   "id": "t07-martin",
+   "id": "t06-martin",
    "persona": "Martín",
-   "tema": "El camión, la ruta y la recepción",
-   "parte": "Demo",
-   "inicio_video": 926.96,
-   "largo": 140.72,
+   "tema": "Logística por dentro",
+   "parte": "Logística",
+   "inicio_video": 951.18,
+   "largo": 201.58,
    "escenas": [
     {
-     "id": "persona-martin",
+     "id": "logistica-documentos",
      "inicio": 0,
-     "largo": 8
+     "largo": 32.5
     },
     {
-     "id": "camion",
-     "inicio": 7.68,
-     "largo": 40
+     "id": "entregas-rutas",
+     "inicio": 32.18,
+     "largo": 30
     },
     {
-     "id": "seguimiento",
-     "inicio": 47.36,
-     "largo": 29
+     "id": "codigo-reparto",
+     "inicio": 61.86,
+     "largo": 17
     },
     {
-     "id": "recepcion",
-     "inicio": 76.04,
-     "largo": 30.5
+     "id": "shedlock",
+     "inicio": 78.54,
+     "largo": 31
     },
     {
-     "id": "problema-entrega",
-     "inicio": 106.22,
-     "largo": 34.5
+     "id": "codigo-shedlock",
+     "inicio": 109.22,
+     "largo": 11.5
+    },
+    {
+     "id": "broker",
+     "inicio": 120.4,
+     "largo": 51.5
+    },
+    {
+     "id": "minio",
+     "inicio": 171.58,
+     "largo": 30
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 8,
-     "dice": "Soy Martín. Les muestro la parte de Logística: el camión, la ruta, el seguimiento y la recepción.",
-     "pantalla": ""
+     "dur": 9,
+     "dice": "En Logística decidimos guardar cada entrega como un solo documento en MongoDB, con todo lo que hace falta para mostrarla adentro.",
+     "pantalla": "En Logística decidimos guardar cada entrega como un solo documento en MongoDB,…"
     },
     {
-     "inicio": 7.68,
+     "inicio": 9,
+     "dur": 11,
+     "dice": "En el diagrama se ve: el destino, la asignación al camión, las fotos de recepción y el historial de estados van como subdocumentos de la entrega.",
+     "pantalla": "En el diagrama se ve"
+    },
+    {
+     "inicio": 20,
+     "dur": 12.5,
+     "dice": "Así, el seguimiento de una entrega es una sola lectura, sin uniones, y cuidamos el rendimiento. La donación y la organización quedan solo como identificadores, porque esos datos son de Donaciones.",
+     "pantalla": "Así, el seguimiento de una entrega es una sola lectura, sin uniones,…"
+    },
+    {
+     "inicio": 32.18,
+     "dur": 9,
+     "dice": "Una entrega pasa por pendiente, en traslado, en la puerta y entregada, o queda como no recibida si no había nadie.",
+     "pantalla": "Una entrega pasa por pendiente, en traslado, en la puerta y entregada,…"
+    },
+    {
+     "inicio": 41.18,
      "dur": 10.5,
-     "dice": "Logística necesita camiones. La administración los carga con su capacidad y su volumen, y ve cuáles están en ruta y cuáles disponibles.",
+     "dice": "Cada noche a las dos, Logística arma las rutas: reparte las entregas entre los camiones según la capacidad que les queda, y después las ordena.",
+     "pantalla": "Cada noche a las dos, Logística arma las rutas"
+    },
+    {
+     "inicio": 51.68,
+     "dur": 10.5,
+     "dice": "Mientras el camión viaja, una tarea guarda su posición, y cuando llega, la entrega pasa sola a en la puerta para que la organización confirme.",
+     "pantalla": "Mientras el camión viaja, una tarea guarda su posición, y cuando llega,…"
+    },
+    {
+     "inicio": 61.86,
+     "dur": 11.5,
+     "dice": "En el código, el reparto mira peso y volumen. Cada entrega va al primer camión al que todavía le entra, y se descuenta de lo que le queda.",
+     "pantalla": "En el código, el reparto mira peso y volumen"
+    },
+    {
+     "inicio": 73.36,
+     "dur": 5.5,
+     "dice": "Si no entra en ninguno, esa noche se queda sin camión.",
+     "pantalla": "Si no entra en ninguno, esa noche se queda sin camión"
+    },
+    {
+     "inicio": 78.54,
+     "dur": 9.5,
+     "dice": "Las réplicas trajeron un problema con esa planificación de las dos de la mañana, porque con dos copias corría dos veces.",
+     "pantalla": "Las réplicas trajeron un problema con esa planificación de las dos de…"
+    },
+    {
+     "inicio": 88.04,
+     "dur": 11,
+     "dice": "Para eso usamos ShedLock, un lock compartido en MongoDB, y la primera réplica que lo agarra hace la tarea mientras la otra la saltea.",
+     "pantalla": "Para eso usamos ShedLock, un lock compartido en MongoDB, y la primera…"
+    },
+    {
+     "inicio": 99.04,
+     "dur": 10.5,
+     "dice": "Aceptamos tener que elegir cuánto dura el lock: si es muy largo y se cae la réplica que lo tiene, la tarea se atrasa.",
+     "pantalla": "Aceptamos tener que elegir cuánto dura el lock"
+    },
+    {
+     "inicio": 109.22,
+     "dur": 11.5,
+     "dice": "En el código es una anotación arriba de cada tarea, con un nombre único por tarea y el tiempo máximo que puede durar el lock.",
+     "pantalla": "En el código es una anotación arriba de cada tarea, con un…"
+    },
+    {
+     "inicio": 120.4,
+     "dur": 8,
+     "dice": "Otra decisión fue poder sumar servicios externos de logística, que reciben los pedidos de formas distintas.",
+     "pantalla": "Otra decisión fue poder sumar servicios externos de logística, que reciben los…"
+    },
+    {
+     "inicio": 128.4,
+     "dur": 11.5,
+     "dice": "Para eso armamos un selector dentro de Donaciones. Elige el servicio externo y le manda el pedido por RabbitMQ o por HTTP, según cuál sea.",
+     "pantalla": "Para eso armamos un selector dentro de Donaciones"
+    },
+    {
+     "inicio": 139.9,
+     "dur": 10.5,
+     "dice": "Por RabbitMQ, el envío espera el acuse, y si el mensaje no llega a ninguna cola, vuelve y se prueba con el siguiente.",
+     "pantalla": "Por RabbitMQ, el envío espera el acuse, y si el mensaje no…"
+    },
+    {
+     "inicio": 150.4,
+     "dur": 9.5,
+     "dice": "Si la respuesta no llega a tiempo, no sabemos si llegó, entonces reintenta con el mismo, y el que recibe descarta el repetido.",
+     "pantalla": "Si la respuesta no llega a tiempo, no sabemos si llegó, entonces…"
+    },
+    {
+     "inicio": 159.9,
+     "dur": 12,
+     "dice": "Con esto cuidamos la interoperabilidad. Aceptamos que un pedido que sigue dudoso después de varios intentos quede como fallido, para que alguien lo revise a mano.",
+     "pantalla": "Con esto cuidamos la interoperabilidad"
+    },
+    {
+     "inicio": 171.58,
+     "dur": 10.5,
+     "dice": "Las fotos, como las de recepción, no van a las bases sino a MinIO, un almacenamiento de archivos compatible con S3, en un bucket privado.",
+     "pantalla": "Las fotos, como las de recepción, no van a las bases sino…"
+    },
+    {
+     "inicio": 182.08,
+     "dur": 11,
+     "dice": "Para subir la foto de un bien, Donaciones le da al navegador un enlace firmado. El navegador la sube directo, sin que el servicio maneje la imagen.",
+     "pantalla": "Para subir la foto de un bien, Donaciones le da al navegador…"
+    },
+    {
+     "inicio": 193.08,
+     "dur": 8.5,
+     "dice": "En la base queda solo la clave del archivo, y lo mismo pasa con los archivos CSV de donantes.",
+     "pantalla": "En la base queda solo la clave del archivo, y lo mismo…"
+    }
+   ]
+  },
+  {
+   "id": "t07-aylen",
+   "persona": "Aylén",
+   "tema": "Logística en el sitio y las pruebas",
+   "parte": "Logística",
+   "inicio_video": 1152.44,
+   "largo": 236.9,
+   "escenas": [
+    {
+     "id": "camion",
+     "inicio": 0,
+     "largo": 42
+    },
+    {
+     "id": "seguimiento",
+     "inicio": 41.68,
+     "largo": 36.5
+    },
+    {
+     "id": "recepcion",
+     "inicio": 77.86,
+     "largo": 51.5
+    },
+    {
+     "id": "problema-entrega",
+     "inicio": 129.04,
+     "largo": 26.5
+    },
+    {
+     "id": "codigo-puertos",
+     "inicio": 155.22,
+     "largo": 32
+    },
+    {
+     "id": "pruebas",
+     "inicio": 186.9,
+     "largo": 50
+    }
+   ],
+   "frases": [
+    {
+     "inicio": 0,
+     "dur": 13,
+     "dice": "Ahora vamos al sitio. Entramos como administración a Camiones, donde se cargan con su capacidad y su volumen, y se ve cuáles están en ruta y cuáles disponibles.",
      "pantalla": "Los camiones, con su capacidad y su volumen"
     },
     {
-     "inicio": 18.18,
-     "dur": 13.5,
-     "dice": "Agregamos uno nuevo: la patente, mil quinientos kilos de capacidad, doce metros cúbicos de volumen y su altura. Con esos datos, Logística sabe cuánto le entra.",
+     "inicio": 13,
+     "dur": 16,
+     "dice": "Agregamos uno nuevo con su patente, mil quinientos kilos de capacidad, doce metros cúbicos de volumen y su altura. Eso es lo que usa Logística para saber cuánto le entra.",
      "pantalla": "1500 kilos y 12 metros cúbicos"
     },
     {
-     "inicio": 31.68,
-     "dur": 7,
-     "dice": "Queda disponible: entra en las próximas rutas.",
+     "inicio": 29,
+     "dur": 6,
+     "dice": "Guardamos, y queda disponible para las próximas rutas.",
      "pantalla": "«Agregaste el camión»"
     },
     {
-     "inicio": 38.68,
-     "dur": 9,
-     "dice": "Todas las noches, a las dos, Logística arma las rutas con los camiones disponibles y las entregas pendientes, según su capacidad.",
+     "inicio": 35,
+     "dur": 7,
+     "dice": "Esta noche a las dos ya entra en el armado de rutas, junto con las entregas pendientes.",
      "pantalla": "A las dos de la mañana, Logística arma las rutas"
     },
     {
-     "inicio": 47.36,
-     "dur": 18,
-     "dice": "Para no esperar a la noche, seguimos otra donación de Lucía que ya está en camino: un shampoo familiar para el mismo comedor. Lucía entra a sus donaciones, abre el detalle y va al seguimiento.",
+     "inicio": 41.68,
+     "dur": 19,
+     "dice": "Para no esperar a la noche, seguimos otra donación de Lucía que ya está en camino, un shampoo familiar para el mismo comedor. Entramos como Lucía, abrimos el detalle y vamos al seguimiento.",
      "pantalla": "Lucía sigue otra donación suya, ya en camino"
     },
     {
-     "inicio": 65.36,
-     "dur": 11,
-     "dice": "Ahí ve el recorrido paso a paso, registrada, asignada, preparada y en camino, y la posición del camión en el mapa.",
+     "inicio": 60.68,
+     "dur": 17.5,
+     "dice": "Ahí se ve el recorrido paso a paso, registrada, asignada, preparada y en camino, y la posición del camión en el mapa. La posición la actualiza una tarea que le pregunta a un simulador dónde está cada camión.",
      "pantalla": "El estado de la entrega y el camión en el mapa"
     },
     {
-     "inicio": 76.04,
-     "dur": 10,
-     "dice": "Cuando el camión llega, el comedor entra a sus entregas y confirma la recepción. Ve qué llegó, de quién y para qué necesidad.",
+     "inicio": 77.86,
+     "dur": 15.5,
+     "dice": "Cuando el camión llega, entramos como el comedor a sus entregas para confirmar la recepción. Ahí se ve qué llegó, de quién y para qué necesidad.",
      "pantalla": "El comedor confirma lo que recibió"
     },
     {
-     "inicio": 86.04,
-     "dur": 13.5,
-     "dice": "Sube una foto de lo que recibió y el número de remito. Los dos datos son obligatorios: la foto es la que después ve quien donó.",
+     "inicio": 93.36,
+     "dur": 21.5,
+     "dice": "Subimos una foto de lo que recibió y el número de remito. Los dos son obligatorios, porque la foto es la que después ve quien donó. La foto va a MinIO, y la entrega guarda solo su clave.",
      "pantalla": "La foto de lo recibido y el número de remito"
     },
     {
-     "inicio": 99.54,
-     "dur": 7,
-     "dice": "Y la entrega queda confirmada. Lucía recibe el aviso con la foto.",
+     "inicio": 114.86,
+     "dur": 14.5,
+     "dice": "Confirmamos, y la entrega queda confirmada. Si justo en ese momento el camión informa que llegó, gana la confirmación del comedor, y la llegada se saltea.",
      "pantalla": "«Recepción confirmada»"
     },
     {
-     "inicio": 106.22,
-     "dur": 14.5,
-     "dice": "No todas las entregas salen bien. Otra organización de la demo, una escuela, tiene una entrega que no pudo seguir: unas sillas escolares, porque el camión no pudo llegar.",
+     "inicio": 129.04,
+     "dur": 12.5,
+     "dice": "No todas las entregas salen bien. Entramos como la Escuela número doce, que tiene una entrega de sillas escolares que no se pudo completar.",
      "pantalla": "Una escuela, cuando la entrega no pudo seguir"
     },
     {
-     "inicio": 120.72,
-     "dur": 13.5,
-     "dice": "Ve qué pasó y qué sigue: todavía no hay fecha de nueva salida, y por ahora no tiene que hacer nada. Cuando llegue, la confirma con la foto, como el comedor.",
+     "inicio": 141.54,
+     "dur": 14,
+     "dice": "Ahí ve qué pasó y qué sigue: todavía no hay fecha de nueva salida, y por ahora no tiene que hacer nada. Cuando llegue, la confirma con foto, como el comedor.",
      "pantalla": "«Qué sigue»: sin fecha de nueva salida, y le avisan"
     },
     {
-     "inicio": 134.22,
+     "inicio": 155.22,
+     "dur": 10,
+     "dice": "Por dentro, cada servicio sigue la misma forma: controladores que solo reciben y responden, servicios con la lógica y puertos hacia afuera.",
+     "pantalla": "Por dentro, cada servicio sigue la misma forma"
+    },
+    {
+     "inicio": 165.22,
+     "dur": 9,
+     "dice": "En el cliente liviano, por ejemplo, las pantallas piden los datos a un puerto que tiene dos implementaciones.",
+     "pantalla": "En el cliente liviano, por ejemplo, las pantallas piden los datos a…"
+    },
+    {
+     "inicio": 174.22,
+     "dur": 13,
+     "dice": "Una devuelve datos de ejemplo y la otra llama a la API real, y una propiedad elige cuál se carga. Así pudimos hacer las pantallas antes que las APIs.",
+     "pantalla": "Una devuelve datos de ejemplo y la otra llama a la API…"
+    },
+    {
+     "inicio": 186.9,
+     "dur": 11,
+     "dice": "Todo esto lo probamos en capas. Hay pruebas unitarias para la lógica, y con Testcontainers probamos contra un PostgreSQL y un RabbitMQ de verdad.",
+     "pantalla": "Todo esto lo probamos en capas"
+    },
+    {
+     "inicio": 197.9,
+     "dur": 11,
+     "dice": "Las pruebas de contrato comparan la API de cada servicio con su especificación, así que si alguien cambia un campo, la prueba falla.",
+     "pantalla": "Las pruebas de contrato comparan la API de cada servicio con su…"
+    },
+    {
+     "inicio": 208.9,
+     "dur": 8.5,
+     "dice": "Y una prueba de punta a punta levanta todo con Docker y recorre los flujos principales.",
+     "pantalla": "Y una prueba de punta a punta levanta todo con Docker y…"
+    },
+    {
+     "inicio": 217.4,
+     "dur": 13,
+     "dice": "Además documentamos veintiún casos de prueba, quince que se recorren sobre el sitio y seis que corren solos. Lo que se vio en esta demo sale de esos casos.",
+     "pantalla": "Además documentamos veintiún casos de prueba, quince que se recorren sobre el…"
+    },
+    {
+     "inicio": 230.4,
      "dur": 6.5,
-     "dice": "Lo que pasa después de que una entrega llega lo cuenta Anush.",
-     "pantalla": "Sigue lo que pasa después de la entrega"
+     "dice": "Y las pruebas corren en cada pull request, junto con el análisis de SonarCloud.",
+     "pantalla": "Y las pruebas corren en cada pull request, junto con el análisis…"
     }
    ]
   },
   {
    "id": "t08-anush",
    "persona": "Anush",
-   "tema": "Avisos y misiones",
-   "parte": "Demo",
-   "inicio_video": 1067.36,
-   "largo": 127.82,
+   "tema": "Notificaciones y seguridad",
+   "parte": "Notificaciones",
+   "inicio_video": 1388.94,
+   "largo": 207.76,
    "escenas": [
     {
-     "id": "persona-anush",
-     "inicio": 0,
-     "largo": 8.5
-    },
-    {
      "id": "entregas-publicas",
-     "inicio": 8.18,
-     "largo": 14
+     "inicio": 0,
+     "largo": 13.5
     },
     {
      "id": "novedad",
-     "inicio": 21.86,
-     "largo": 47.5
+     "inicio": 13.18,
+     "largo": 25.5
     },
     {
-     "id": "contacto",
-     "inicio": 69.04,
-     "largo": 38.5
+     "id": "notificaciones-medios",
+     "inicio": 38.36,
+     "largo": 29.5
     },
     {
-     "id": "novedades-admin",
-     "inicio": 107.22,
-     "largo": 14
+     "id": "codigo-medio",
+     "inicio": 67.54,
+     "largo": 20
     },
     {
-     "id": "parte-3",
-     "inicio": 120.82,
-     "largo": 7
+     "id": "inbox",
+     "inicio": 87.22,
+     "largo": 45.5
+    },
+    {
+     "id": "codigo-inbox",
+     "inicio": 132.4,
+     "largo": 12
+    },
+    {
+     "id": "sesion",
+     "inicio": 144.08,
+     "largo": 50.5
+    },
+    {
+     "id": "codigo-humo",
+     "inicio": 194.26,
+     "largo": 13.5
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 8.5,
-     "dice": "Soy Anush. Me toca lo que pasa después de la entrega: los avisos, las misiones y el contacto.",
-     "pantalla": ""
-    },
-    {
-     "inicio": 8.18,
-     "dur": 14,
-     "dice": "La entrega confirmada aparece en la página pública de entregas, junto con las demás. Es la prueba, a la vista de cualquiera, de que la ayuda llegó a destino.",
+     "dur": 13.5,
+     "dice": "La entrega confirmada aparece en la página pública de entregas, junto con las demás. Es la prueba, a la vista de cualquiera, de que la ayuda llegó.",
      "pantalla": "Las entregas confirmadas, a la vista de todos"
     },
     {
-     "inicio": 21.86,
-     "dur": 8,
-     "dice": "Volvemos a Lucía. Tiene una novedad en la campanita: su entrega llegó.",
+     "inicio": 13.18,
+     "dur": 7.5,
+     "dice": "Volvemos a Lucía, que tiene una novedad en la campanita: su entrega llegó.",
      "pantalla": "Lucía tiene una novedad en la campanita"
     },
     {
-     "inicio": 29.86,
-     "dur": 8.5,
-     "dice": "Notificaciones recibió el aviso por RabbitMQ y lo guardó una sola vez, aunque le haya llegado repetido.",
+     "inicio": 20.68,
+     "dur": 7,
+     "dice": "Notificaciones recibió ese aviso por RabbitMQ y lo guardó una sola vez, aunque le haya llegado repetido.",
      "pantalla": "Notificaciones guarda cada aviso una sola vez"
     },
     {
-     "inicio": 38.36,
-     "dur": 11.5,
+     "inicio": 27.68,
+     "dur": 11,
      "dice": "En sus donaciones, la de hoy ya figura como entrega confirmada, con la fecha en que el comedor la recibió.",
      "pantalla": "Su donación figura como «Entrega confirmada»"
     },
     {
-     "inicio": 49.86,
+     "inicio": 38.36,
+     "dur": 10,
+     "dice": "Por dentro, Notificaciones escucha los eventos de los otros servicios: donación asignada, en camino y recibida, misión cumplida, subió de categoría y donante inactivo.",
+     "pantalla": "Por dentro, Notificaciones escucha los eventos de los otros servicios"
+    },
+    {
+     "inicio": 48.36,
+     "dur": 12,
+     "dice": "Cada persona tiene sus medios de contacto, con uno predeterminado, y medio de contacto es una clase abstracta: teléfono y correo mandan su mensaje cada uno a su manera.",
+     "pantalla": "Cada persona tiene sus medios de contacto, con uno predeterminado, y medio…"
+    },
+    {
+     "inicio": 60.36,
+     "dur": 7.5,
+     "dice": "Con esto cuidamos la extensibilidad, porque sumar otro medio es sumar una subclase sin tocar la notificación.",
+     "pantalla": "Con esto cuidamos la extensibilidad, porque sumar otro medio es sumar una…"
+    },
+    {
+     "inicio": 67.54,
+     "dur": 10,
+     "dice": "En el código, cada medio le pide al emisor que le mande a él, por ejemplo el correo llama a enviarA consigo mismo.",
+     "pantalla": "En el código, cada medio le pide al emisor que le mande…"
+    },
+    {
+     "inicio": 77.54,
+     "dur": 10,
+     "dice": "Es un doble despacho: el emisor sabe mandar a un correo o a un teléfono, y la notificación nunca pregunta de qué tipo es.",
+     "pantalla": "Es un doble despacho"
+    },
+    {
+     "inicio": 87.22,
      "dur": 11,
-     "dice": "Y en Misiones, Incentivos suma cada entrega confirmada a su avance. Cada misión muestra cuánto le falta para completarla.",
-     "pantalla": "En «Misiones», cada entrega confirmada suma a su avance"
+     "dice": "Que un aviso llegue repetido fue justamente un problema, porque RabbitMQ garantiza que el mensaje llega al menos una vez, pero no exactamente una.",
+     "pantalla": "Que un aviso llegue repetido fue justamente un problema, porque RabbitMQ garantiza…"
     },
     {
-     "inicio": 60.86,
-     "dur": 8.5,
-     "dice": "Al completar una misión, gana una insignia. La idea es que quien dona una vez vuelva a donar.",
-     "pantalla": "Las misiones dan insignias"
+     "inicio": 98.22,
+     "dur": 9.5,
+     "dice": "Si Notificaciones procesa dos veces el mismo aviso, el donante recibe dos mails, y si lo hace Incentivos, cuenta dos veces la misma donación.",
+     "pantalla": "Si Notificaciones procesa dos veces el mismo aviso, el donante recibe dos…"
     },
     {
-     "inicio": 69.04,
-     "dur": 13,
-     "dice": "Los avisos también van para el otro lado. Cualquiera, sin cuenta, puede escribir por el formulario de contacto: elige sobre qué es, escribe el mensaje y deja un correo.",
-     "pantalla": "Cualquiera puede escribir sin cuenta"
+     "inicio": 107.72,
+     "dur": 16,
+     "dice": "Para eso usamos el patrón inbox: cada mensaje trae un identificador, y el que lo recibe lo anota en una tabla de procesados, en la misma transacción en que lo procesa. Si ya estaba anotado, lo ignora.",
+     "pantalla": "Para eso usamos el patrón inbox"
     },
     {
-     "inicio": 82.04,
-     "dur": 16.5,
-     "dice": "Por ejemplo, para preguntar si la entrega de ayer al comedor llegó completa. El correo es para poder responderle: no hace falta crear una cuenta.",
-     "pantalla": "Una consulta sobre una entrega"
-    },
-    {
-     "inicio": 98.54,
+     "inicio": 123.72,
      "dur": 9,
-     "dice": "Al enviarlo, el sitio confirma que lo recibió y le da un número para seguirlo.",
-     "pantalla": "«Recibimos tu mensaje», con su número"
+     "dice": "Con esto cuidamos la confiabilidad, y aceptamos una escritura más por mensaje y una tabla que va creciendo.",
+     "pantalla": "Con esto cuidamos la confiabilidad, y aceptamos una escritura más por mensaje…"
     },
     {
-     "inicio": 107.22,
-     "dur": 14,
-     "dice": "Y la administración lo ve en sus novedades, con el tema y el número del mensaje, junto con los demás avisos del sistema.",
-     "pantalla": "La administración lo ve en sus «Novedades»"
+     "inicio": 132.4,
+     "dur": 12,
+     "dice": "En el código es una sola consulta: si la inserción no agrega ninguna fila, el aviso ya se había procesado y se descarta sin hacer nada.",
+     "pantalla": "En el código es una sola consulta"
     },
     {
-     "inicio": 120.82,
+     "inicio": 144.08,
+     "dur": 11.5,
+     "dice": "La seguridad también la trabajamos acá. Hay cuatro tipos de cuenta que entran al sistema, donante, organización, administración y los propios servicios, y cada una puede hacer cosas distintas.",
+     "pantalla": "La seguridad también la trabajamos acá"
+    },
+    {
+     "inicio": 155.58,
+     "dur": 10.5,
+     "dice": "Para no programar el ingreso en cada servicio, la identidad la maneja Keycloak, y el cliente liviano inicia la sesión con él.",
+     "pantalla": "Para no programar el ingreso en cada servicio, la identidad la maneja…"
+    },
+    {
+     "inicio": 166.08,
      "dur": 7,
-     "dice": "Con esto cerramos la demo. Aylén les muestra cómo está hecho por dentro.",
-     "pantalla": ""
+     "dice": "Keycloak devuelve un token firmado con los roles, y cada pedido lleva ese token.",
+     "pantalla": "Keycloak devuelve un token firmado con los roles, y cada pedido lleva…"
+    },
+    {
+     "inicio": 173.08,
+     "dur": 11,
+     "dice": "El gateway lo valida primero y cada servicio lo vuelve a validar, así que si alguien saltea el gateway, el servicio igual lo rechaza.",
+     "pantalla": "El gateway lo valida primero y cada servicio lo vuelve a validar,…"
+    },
+    {
+     "inicio": 184.08,
+     "dur": 10.5,
+     "dice": "Con esto cuidamos la seguridad, y aceptamos un poco de trabajo de más en cada pedido, y que sin Keycloak nadie pueda iniciar sesión.",
+     "pantalla": "Con esto cuidamos la seguridad, y aceptamos un poco de trabajo de…"
+    },
+    {
+     "inicio": 194.26,
+     "dur": 13.5,
+     "dice": "Lo probamos con un script sobre el despliegue publicado: sin token da cuatrocientos uno, con administración da doscientos, y con un token válido pero sin el rol, cuatrocientos tres.",
+     "pantalla": "Lo probamos con un script sobre el despliegue publicado"
     }
    ]
   },
   {
-   "id": "t09-aylen",
-   "persona": "Aylén",
-   "tema": "El dominio, el código y las pruebas",
-   "parte": "Código",
-   "inicio_video": 1194.86,
-   "largo": 249.3,
+   "id": "t09-belen",
+   "persona": "Belén",
+   "tema": "Despliegue y fallas",
+   "parte": "Despliegue",
+   "inicio_video": 1596.3,
+   "largo": 106.86,
    "escenas": [
     {
-     "id": "persona-aylen",
+     "id": "swarm",
      "inicio": 0,
-     "largo": 6
+     "largo": 42.5
     },
     {
-     "id": "dominio-donacion",
-     "inicio": 5.68,
-     "largo": 27
+     "id": "caos",
+     "inicio": 42.18,
+     "largo": 31.5
     },
     {
-     "id": "codigo-estado",
-     "inicio": 32.36,
-     "largo": 16
+     "id": "azure",
+     "inicio": 73.36,
+     "largo": 33.5
+    }
+   ],
+   "frases": [
+    {
+     "inicio": 0,
+     "dur": 7,
+     "dice": "Para la disponibilidad queríamos varias copias de cada servicio, así si una se cae, otra sigue atendiendo.",
+     "pantalla": "Para la disponibilidad queríamos varias copias de cada servicio, así si una…"
     },
     {
-     "id": "der-donaciones",
-     "inicio": 48.04,
-     "largo": 10
+     "inicio": 7,
+     "dur": 8,
+     "dice": "Primero pensamos en Kubernetes, pero armarlo nos llevaba unos seis días que el plan no tenía.",
+     "pantalla": "Primero pensamos en Kubernetes, pero armarlo nos llevaba unos seis días que…"
+    },
+    {
+     "inicio": 15,
+     "dur": 11.5,
+     "dice": "Entonces fuimos con Docker Swarm en una sola máquina. Usa los mismos archivos de Compose que ya teníamos y reemplaza solo lo que se cae.",
+     "pantalla": "Entonces fuimos con Docker Swarm en una sola máquina"
+    },
+    {
+     "inicio": 26.5,
+     "dur": 9,
+     "dice": "Los servicios, el gateway y el cliente liviano corren con dos réplicas, y las bases, RabbitMQ y Keycloak, con una.",
+     "pantalla": "Los servicios, el gateway y el cliente liviano corren con dos réplicas,…"
+    },
+    {
+     "inicio": 35.5,
+     "dur": 7,
+     "dice": "Aceptamos que sea una sola máquina: si se cae la máquina, se cae todo.",
+     "pantalla": "Aceptamos que sea una sola máquina"
+    },
+    {
+     "inicio": 42.18,
+     "dur": 8,
+     "dice": "Para ver si aguantaba, matamos y congelamos réplicas de Incentivos a propósito, con un script de caos.",
+     "pantalla": "Para ver si aguantaba, matamos y congelamos réplicas de Incentivos a propósito,…"
+    },
+    {
+     "inicio": 50.18,
+     "dur": 6.5,
+     "dice": "Una réplica muerta volvió en veintisiete segundos, sin ningún pedido fallido.",
+     "pantalla": "Una réplica muerta volvió en veintisiete segundos, sin ningún pedido fallido"
+    },
+    {
+     "inicio": 56.68,
+     "dur": 17,
+     "dice": "La congelada fue el caso feo: Swarm tardó veintiocho segundos en sacarla, y en ese rato fallaron cinco de treinta y cinco pedidos. Esto muestra que Swarm se da cuenta enseguida cuando algo se muere, pero tarda más cuando se cuelga.",
+     "pantalla": "La congelada fue el caso feo"
+    },
+    {
+     "inicio": 73.36,
+     "dur": 7.5,
+     "dice": "Todo esto es pesado: con dos réplicas, los topes de memoria suman casi doce gigas.",
+     "pantalla": "Todo esto es pesado"
+    },
+    {
+     "inicio": 80.86,
+     "dur": 13,
+     "dice": "Lo publicamos en una máquina virtual de Azure de dieciséis gigas, con el plan para estudiantes. Adelante, Caddy pone el https, y las bases guardan sus datos en volúmenes.",
+     "pantalla": "Lo publicamos en una máquina virtual de Azure de dieciséis gigas, con…"
+    },
+    {
+     "inicio": 93.86,
+     "dur": 13,
+     "dice": "Aceptamos que RabbitMQ no tenga volumen. El outbox cubre la caída de un servicio, pero no la de RabbitMQ: si se reinicia, se pierde lo que esperaba en una cola.",
+     "pantalla": "Aceptamos que RabbitMQ no tenga volumen"
+    }
+   ]
+  },
+  {
+   "id": "t10-miri",
+   "persona": "Miri",
+   "tema": "Incentivos y cierre",
+   "parte": "Incentivos",
+   "inicio_video": 1702.76,
+   "largo": 203.86,
+   "escenas": [
+    {
+     "id": "misiones",
+     "inicio": 0,
+     "largo": 23
     },
     {
      "id": "dominio-misiones",
-     "inicio": 57.72,
-     "largo": 20
+     "inicio": 22.68,
+     "largo": 21
     },
     {
      "id": "codigo-mision",
-     "inicio": 77.4,
-     "largo": 21.5
+     "inicio": 43.36,
+     "largo": 23.5
     },
     {
      "id": "incentivos-reglas",
-     "inicio": 98.58,
-     "largo": 39
+     "inicio": 66.54,
+     "largo": 36
     },
     {
-     "id": "codigo-puertos",
-     "inicio": 137.26,
-     "largo": 30
+     "id": "codigo-ascenso",
+     "inicio": 102.22,
+     "largo": 16.5
     },
     {
-     "id": "traza",
-     "inicio": 166.94,
-     "largo": 34.5
+     "id": "incentivos-ranking",
+     "inicio": 118.4,
+     "largo": 17.5
     },
     {
-     "id": "codigo-traza",
-     "inicio": 201.12,
-     "largo": 7.5
+     "id": "codigo-tareas-incentivos",
+     "inicio": 135.58,
+     "largo": 14
     },
     {
-     "id": "pruebas",
-     "inicio": 208.3,
-     "largo": 41
-    }
-   ],
-   "frases": [
-    {
-     "inicio": 0,
-     "dur": 6,
-     "dice": "Soy Aylén. Les muestro el dominio, el código y cómo lo probamos.",
-     "pantalla": ""
+     "id": "n8n",
+     "inicio": 149.26,
+     "largo": 40
     },
-    {
-     "inicio": 5.68,
-     "dur": 11.5,
-     "dice": "Empiezo por el dominio. En Donaciones, una donación tiene sus ítems, y cada ítem es un bien con su cantidad, su estado y su vencimiento.",
-     "pantalla": "El dominio: una donación con sus ítems"
-    },
-    {
-     "inicio": 17.18,
-     "dur": 8.5,
-     "dice": "Su estado avanza en un orden fijo: cargada, normalizada y segmentada. Cada cambio queda guardado en un historial.",
-     "pantalla": "Su estado avanza en orden y queda en un historial"
-    },
-    {
-     "inicio": 25.68,
-     "dur": 7,
-     "dice": "Y cada paso publica un evento, que es lo que escuchan los otros servicios.",
-     "pantalla": "Cada paso publica un evento"
-    },
-    {
-     "inicio": 32.36,
-     "dur": 9.5,
-     "dice": "En el código, cada paso controla desde qué estado se puede llegar. Si no corresponde, la operación se rechaza.",
-     "pantalla": "Cada paso controla desde qué estado se llega"
-    },
-    {
-     "inicio": 41.86,
-     "dur": 6.5,
-     "dice": "Y avanzar de estado anota el cambio en el historial antes de actualizarlo.",
-     "pantalla": "Avanzar anota el cambio en el historial"
-    },
-    {
-     "inicio": 48.04,
-     "dur": 10,
-     "dice": "En la base de datos queda así: la donación, sus ítems y el historial de estados, cada uno en su tabla.",
-     "pantalla": "En la base: donación, ítems e historial"
-    },
-    {
-     "inicio": 57.72,
-     "dur": 11.5,
-     "dice": "Incentivos es lo que fideliza a quien dona. Cada misión tiene un objetivo, por ejemplo donar varios meses seguidos, y al cumplirla da una insignia.",
-     "pantalla": "Incentivos: misiones con objetivo e insignia"
-    },
-    {
-     "inicio": 69.22,
-     "dur": 8.5,
-     "dice": "Hay cuatro tipos de misión. Todas se evalúan igual; lo único que cambia es cómo calculan el progreso.",
-     "pantalla": "Cuatro tipos de misión, el mismo recorrido"
-    },
-    {
-     "inicio": 77.4,
-     "dur": 13.5,
-     "dice": "Es un método plantilla. Evaluar el progreso está escrito una sola vez en la clase madre: si se llega al objetivo, se completa la misión y se entrega la insignia.",
-     "pantalla": "Método plantilla: evaluar está escrito una vez"
-    },
-    {
-     "inicio": 90.9,
-     "dur": 8,
-     "dice": "Cada tipo de misión implementa solo este método. Sumar una misión nueva es sumar una clase.",
-     "pantalla": "Cada tipo solo implementa el cálculo"
-    },
-    {
-     "inicio": 98.58,
-     "dur": 13,
-     "dice": "Las misiones se agrupan en tres categorías: colaborador, sostenedor y transformador. Cada una tiene dos misiones, y cada misión da su insignia, como Racha Inicial por donar tres meses seguidos.",
-     "pantalla": "Tres categorías, con dos misiones e insignias cada una"
-    },
-    {
-     "inicio": 111.58,
-     "dur": 11.5,
-     "dice": "Cuando completa todas las misiones de su categoría, el donante sube a la siguiente. Cada misión cumplida y cada ascenso le llegan como aviso, por Notificaciones.",
-     "pantalla": "Con todas sus misiones completas, sube de categoría"
-    },
-    {
-     "inicio": 123.08,
-     "dur": 14.5,
-     "dice": "Y hay tareas programadas: el último día del mes se arma el ranking de donantes, el primero se revisan las rachas, y todos los días a las ocho se avisa a quien dejó de donar.",
-     "pantalla": "Ranking, rachas e inactividad, en tareas programadas"
-    },
-    {
-     "inicio": 137.26,
-     "dur": 9,
-     "dice": "Cada servicio sigue la misma forma: controladores que solo reciben y responden, servicios con la lógica y puertos hacia afuera.",
-     "pantalla": "Controladores, servicios y puertos hacia afuera"
-    },
-    {
-     "inicio": 146.26,
-     "dur": 9,
-     "dice": "Un ejemplo en el cliente liviano. Las pantallas piden los datos a un puerto, que tiene dos implementaciones.",
-     "pantalla": "Las pantallas piden datos a un «puerto»"
-    },
-    {
-     "inicio": 155.26,
-     "dur": 12,
-     "dice": "Una devuelve datos de ejemplo y la otra llama a la API real. Una propiedad elige cuál se carga, así hicimos las pantallas antes que las APIs.",
-     "pantalla": "Una de ejemplo y otra REST: una propiedad elige"
-    },
-    {
-     "inicio": 166.94,
-     "dur": 8,
-     "dice": "Con tantos servicios, seguir un pedido era difícil. Un error en Notificaciones podía venir de un clic en el cliente.",
-     "pantalla": "Seguir un pedido entre servicios era difícil"
-    },
-    {
-     "inicio": 174.94,
-     "dur": 11,
-     "dice": "Por eso cada pedido lleva un identificador de traza. Lo crea el cliente liviano, lo propaga el gateway y viaja también en los mensajes.",
-     "pantalla": "Cada pedido lleva un «identificador de traza»"
-    },
-    {
-     "inicio": 185.94,
-     "dur": 7.5,
-     "dice": "En Grafana se busca ese identificador y aparecen los registros del gateway y de Donaciones.",
-     "pantalla": "En Grafana: los registros del gateway y de Donaciones"
-    },
-    {
-     "inicio": 193.44,
-     "dur": 8,
-     "dice": "Quedó a medias: en varios consumidores de mensajes, entre ellos Incentivos, la traza todavía se corta.",
-     "pantalla": "A medias: en varios consumidores la traza se corta"
-    },
-    {
-     "inicio": 201.12,
-     "dur": 7.5,
-     "dice": "Acá el gateway copia el identificador en el pedido que le manda al servicio.",
-     "pantalla": "El gateway copia la traza al pedido del servicio"
-    },
-    {
-     "inicio": 208.3,
-     "dur": 10,
-     "dice": "Las pruebas van en capas. Unitarias para la lógica, y con Testcontainers probamos contra un PostgreSQL y un RabbitMQ de verdad.",
-     "pantalla": "Unitarias, y Testcontainers contra bases y colas reales"
-    },
-    {
-     "inicio": 218.3,
-     "dur": 10,
-     "dice": "Las pruebas de contrato comparan la API de cada servicio con su especificación. Si alguien cambia un campo, la prueba falla.",
-     "pantalla": "Contrato: la API contra su especificación OpenAPI"
-    },
-    {
-     "inicio": 228.3,
-     "dur": 8.5,
-     "dice": "Y una prueba de punta a punta levanta todo con Docker y recorre los flujos principales.",
-     "pantalla": "Punta a punta: todo levantado con Docker"
-    },
-    {
-     "inicio": 236.8,
-     "dur": 12.5,
-     "dice": "Además documentamos veintiún casos de prueba: quince se recorren sobre el sitio y seis corren solos. Lo que vieron en la demo sale de esos casos. Cierra Tade.",
-     "pantalla": "21 casos documentados: 15 sobre el sitio y 6 automáticos"
-    }
-   ]
-  },
-  {
-   "id": "t10-tade",
-   "persona": "Tade",
-   "tema": "Cierre",
-   "parte": "Cierre",
-   "inicio_video": 1443.56,
-   "largo": 16.5,
-   "escenas": [
     {
      "id": "cierre",
-     "inicio": 0,
-     "largo": 16.5
+     "inicio": 188.86,
+     "largo": 15
     }
    ],
    "frases": [
     {
      "inicio": 0,
-     "dur": 7.5,
-     "dice": "Eso es DonaTrack. Partimos de algo simple: que una donación llegue y que todos sepan dónde está.",
-     "pantalla": ""
+     "dur": 12.5,
+     "dice": "Volvemos a la cuenta de Lucía, ahora en Misiones. Incentivos suma cada entrega confirmada a su avance, y cada misión muestra cuánto le falta para completarla.",
+     "pantalla": "Volvemos a la cuenta de Lucía, ahora en Misiones"
     },
     {
-     "inicio": 7.5,
+     "inicio": 12.5,
+     "dur": 10.5,
+     "dice": "Al completar una misión gana una insignia, con su imagen y su descripción, y la idea es que quien dona una vez vuelva a donar.",
+     "pantalla": "Al completar una misión gana una insignia, con su imagen y su…"
+    },
+    {
+     "inicio": 22.68,
+     "dur": 9.5,
+     "dice": "Para modelarlo, cada misión tiene un objetivo, por ejemplo donar varios meses seguidos, y al cumplirla da una insignia.",
+     "pantalla": "Para modelarlo, cada misión tiene un objetivo, por ejemplo donar varios meses…"
+    },
+    {
+     "inicio": 32.18,
+     "dur": 11.5,
+     "dice": "Hay cuatro tipos de misión, racha, completitud, donador hábil y donaciones exitosas, y todas se evalúan igual. Lo único que cambia es cómo calculan el progreso.",
+     "pantalla": "Hay cuatro tipos de misión, racha, completitud, donador hábil y donaciones exitosas…"
+    },
+    {
+     "inicio": 43.36,
+     "dur": 13.5,
+     "dice": "Por eso es un método plantilla: evaluar el progreso está escrito una sola vez en la clase madre, que completa la misión y entrega la insignia si se llega al objetivo.",
+     "pantalla": "Por eso es un método plantilla"
+    },
+    {
+     "inicio": 56.86,
+     "dur": 10,
+     "dice": "Cada tipo implementa solo este método, así que sumar una misión nueva es sumar una clase, y con eso cuidamos la extensibilidad.",
+     "pantalla": "Cada tipo implementa solo este método, así que sumar una misión nueva…"
+    },
+    {
+     "inicio": 66.54,
+     "dur": 11,
+     "dice": "Las misiones se agrupan en tres categorías, colaborador, sostenedor y transformador, con dos misiones cada una, como Racha Inicial, que pide donar tres meses seguidos.",
+     "pantalla": "Las misiones se agrupan en tres categorías, colaborador, sostenedor y transformador…"
+    },
+    {
+     "inicio": 77.54,
+     "dur": 11,
+     "dice": "Cuando completa todas las misiones de su categoría, el donante sube a la siguiente, y cada misión cumplida y cada ascenso le llegan como aviso.",
+     "pantalla": "Cuando completa todas las misiones de su categoría, el donante sube a…"
+    },
+    {
+     "inicio": 88.54,
+     "dur": 14,
+     "dice": "Además hay tareas programadas: el último día del mes se arma el ranking y el primero se revisan las rachas. Y todos los días a las ocho se avisa a quien dejó de donar.",
+     "pantalla": "Además hay tareas programadas"
+    },
+    {
+     "inicio": 102.22,
+     "dur": 10,
+     "dice": "En el código del ascenso, si todas las misiones de su categoría están completas y todavía no es transformador, sube a la siguiente.",
+     "pantalla": "En el código del ascenso, si todas las misiones de su categoría…"
+    },
+    {
+     "inicio": 112.22,
+     "dur": 6.5,
+     "dice": "Guarda el cambio en su historial y registra un evento, que después escucha Notificaciones.",
+     "pantalla": "Guarda el cambio en su historial y registra un evento, que después…"
+    },
+    {
+     "inicio": 118.4,
+     "dur": 8.5,
+     "dice": "El ranking del mes lo calcula un gestor con todos los donantes del período, según las misiones que completaron.",
+     "pantalla": "El ranking del mes lo calcula un gestor con todos los donantes…"
+    },
+    {
+     "inicio": 126.9,
      "dur": 9,
-     "dice": "En el camino tomamos decisiones con costos, y se los contamos tal cual. Gracias por escucharnos.",
-     "pantalla": ""
+     "dice": "El resultado lo guardamos como un agregado propio, con sus entradas y su podio, que son los tres primeros del mes.",
+     "pantalla": "El resultado lo guardamos como un agregado propio, con sus entradas y…"
+    },
+    {
+     "inicio": 135.58,
+     "dur": 8,
+     "dice": "Las tareas de Incentivos usan ShedLock, igual que Logística, así que con dos réplicas corren una sola vez.",
+     "pantalla": "Las tareas de Incentivos usan ShedLock, igual que Logística, así que con…"
+    },
+    {
+     "inicio": 143.58,
+     "dur": 6,
+     "dice": "Y cada corrida arranca su propia traza, para poder seguirla en Grafana.",
+     "pantalla": "Y cada corrida arranca su propia traza, para poder seguirla en Grafana"
+    },
+    {
+     "inicio": 149.26,
+     "dur": 8.5,
+     "dice": "El ranking y las insignias también se publican afuera, con n8n, una herramienta para armar automatizaciones como flujos visuales.",
+     "pantalla": "El ranking y las insignias también se publican afuera, con n8n, una…"
+    },
+    {
+     "inicio": 157.76,
+     "dur": 8.5,
+     "dice": "Cuando un donante gana una insignia, o sale el ranking del mes, Incentivos llama a n8n por un webhook.",
+     "pantalla": "Cuando un donante gana una insignia, o sale el ranking del mes,…"
+    },
+    {
+     "inicio": 166.26,
+     "dur": 13.5,
+     "dice": "El flujo arma el texto con hashtags, genera la imagen y la publica en una red social, que es simulada: el pedido va a un servicio de prueba que devuelve lo que recibe.",
+     "pantalla": "El flujo arma el texto con hashtags, genera la imagen y la…"
+    },
+    {
+     "inicio": 179.76,
+     "dur": 9.5,
+     "dice": "Así, cambiar el texto de la publicación se hace en el flujo, sin tocar el código de Incentivos ni volver a desplegarlo.",
+     "pantalla": "Así, cambiar el texto de la publicación se hace en el flujo,…"
+    },
+    {
+     "inicio": 188.86,
+     "dur": 11,
+     "dice": "Eso es DonaTrack. Lo que más aprendimos como grupo es que cada decisión tiene un costo. Diseñar es elegir cuál aceptar, como en cada problema que contamos.",
+     "pantalla": "Eso es DonaTrack"
+    },
+    {
+     "inicio": 199.86,
+     "dur": 4,
+     "dice": "Gracias por mirarlo.",
+     "pantalla": "Gracias por mirarlo"
     }
    ]
   }
