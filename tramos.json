@@ -1,6 +1,6 @@
 {
  "titulo": "DonaTrack · entrega final · Grupo 5",
- "largo": 1908.12,
+ "largo": 1909.62,
  "palabras_por_seg": 2.8,
  "tramos": [
   {
@@ -583,7 +583,7 @@
    "tema": "El sitio, la donante y la asignación",
    "parte": "El sitio",
    "inicio_video": 722.36,
-   "largo": 230.22,
+   "largo": 231.72,
    "escenas": [
     {
      "id": "sitio",
@@ -593,21 +593,21 @@
     {
      "id": "portada",
      "inicio": 43.68,
-     "largo": 12.5
+     "largo": 14
     },
     {
      "id": "alta-donante",
-     "inicio": 55.86,
+     "inicio": 57.36,
      "largo": 61
     },
     {
      "id": "registrar-donacion",
-     "inicio": 116.54,
+     "inicio": 118.04,
      "largo": 52
     },
     {
      "id": "asignacion",
-     "inicio": 168.22,
+     "inicio": 169.72,
      "largo": 62
     }
    ],
@@ -638,90 +638,90 @@
     },
     {
      "inicio": 43.68,
-     "dur": 12.5,
-     "dice": "Esta es la portada pública. Sin iniciar sesión se entiende cómo funciona: llevás tu donación al depósito, el equipo la registra y ves a qué organización va.",
+     "dur": 14,
+     "dice": "Esta es la portada pública. Sin iniciar sesión se entiende cómo funciona: la donación se lleva al depósito, el equipo la registra y después se ve a qué organización va.",
      "pantalla": "La portada pública, sin iniciar sesión"
     },
     {
-     "inicio": 55.86,
+     "inicio": 57.36,
      "dur": 11.5,
      "dice": "Del otro lado están los que donan. Valeria, una persona nueva, entra a la portada y se suma desde el botón Quiero donar.",
      "pantalla": "Una persona nueva se suma desde Quiero donar"
     },
     {
-     "inicio": 67.36,
+     "inicio": 68.86,
      "dur": 15,
      "dice": "El registro lo hace Keycloak y no nuestra aplicación. Valeria pone su correo, una clave, su nombre y su apellido, y la clave nunca pasa por nuestros servicios.",
      "pantalla": "El registro lo hace Keycloak"
     },
     {
-     "inicio": 82.36,
+     "inicio": 83.86,
      "dur": 20.5,
      "dice": "Después elige cómo va a participar: como persona donante, como empresa u ONG que dona, o como organización que recibe. Elige persona donante y completa su perfil, con la aceptación de los términos y la política de privacidad.",
      "pantalla": "Elige Persona donante y completa su perfil"
     },
     {
-     "inicio": 102.86,
+     "inicio": 104.36,
      "dur": 14,
      "dice": "Y ya es donante, porque toda cuenta nueva nace con ese rol. Su inicio todavía está vacío, porque no donó nada. Cuando le registremos una donación, va a aparecer ahí.",
      "pantalla": "Toda cuenta nueva nace como donante"
     },
     {
-     "inicio": 116.54,
+     "inicio": 118.04,
      "dur": 11.5,
      "dice": "Ahora entramos como administración, que es quien registra las donaciones cuando llegan al depósito, y vamos a Donaciones, donde está todo lo recibido.",
      "pantalla": "La administración registra lo que se recibe"
     },
     {
-     "inicio": 128.04,
+     "inicio": 129.54,
      "dur": 14.5,
      "dice": "Primero buscamos quién dona: Lucía Fernández, una donante que ya tenía cuenta. Así la donación queda a su nombre y la puede seguir desde su inicio.",
      "pantalla": "Primero, quién dona: «Lucía Fernández»"
     },
     {
-     "inicio": 142.54,
+     "inicio": 144.04,
      "dur": 18.5,
      "dice": "Después cargamos qué dona, doce cajas de leche larga vida. Como es un alimento, le ponemos la fecha de vencimiento y el depósito donde queda, que es lo que usa la asignación.",
      "pantalla": "Qué se dona, cuánto y cuándo vence"
     },
     {
-     "inicio": 161.04,
+     "inicio": 162.54,
      "dur": 7.5,
      "dice": "Guardamos, y la donación queda en el Depósito Central, lista para asignar.",
      "pantalla": "«Registraste la donación»"
     },
     {
-     "inicio": 168.22,
+     "inicio": 169.72,
      "dur": 9.5,
      "dice": "Volvemos al inicio de la administración, donde se ve todo lo que espera la decisión de una persona.",
      "pantalla": "La administración ve lo que espera una decisión"
     },
     {
-     "inicio": 177.72,
+     "inicio": 179.22,
      "dur": 8.5,
      "dice": "La asignación cruza las donaciones disponibles con las necesidades publicadas, y propone a qué organización va cada una.",
      "pantalla": "Cruza donaciones disponibles con necesidades publicadas"
     },
     {
-     "inicio": 186.22,
+     "inicio": 187.72,
      "dur": 10,
      "dice": "La corremos ahora, sin esperar al horario, y revisa todas las donaciones disponibles de una vez.",
      "pantalla": "«Correr la asignación»"
     },
     {
-     "inicio": 196.22,
+     "inicio": 197.72,
      "dur": 11.5,
      "dice": "El sistema no decide solo: deja propuestas, y una persona las revisa antes de aprobarlas. Cada propuesta dice qué donaciones van a qué organización.",
      "pantalla": "No decide sola: deja «propuestas» para revisar"
     },
     {
-     "inicio": 207.72,
+     "inicio": 209.22,
      "dur": 10,
      "dice": "Aprobamos una, y las que pedían la misma donación pasan a Conflictos, para resolverlas a mano.",
      "pantalla": "«Aprobaste la propuesta»"
     },
     {
-     "inicio": 217.72,
+     "inicio": 219.22,
      "dur": 12.5,
      "dice": "Al aprobarla, Donaciones guarda la asignación y deja el pedido de entrega en el outbox. Así Logística lo recibe enseguida, y la donación sale cuando se arme la ruta.",
      "pantalla": "El pedido de entrega queda en la bandeja de salida"
@@ -733,7 +733,7 @@
    "persona": "Martín",
    "tema": "Logística por dentro",
    "parte": "Logística",
-   "inicio_video": 952.18,
+   "inicio_video": 953.68,
    "largo": 201.58,
    "escenas": [
     {
@@ -900,7 +900,7 @@
    "persona": "Aylén",
    "tema": "Logística en el sitio y las pruebas",
    "parte": "Logística",
-   "inicio_video": 1153.44,
+   "inicio_video": 1154.94,
    "largo": 237.9,
    "escenas": [
     {
@@ -1056,7 +1056,7 @@
    "persona": "Anush",
    "tema": "Notificaciones y seguridad",
    "parte": "Notificaciones",
-   "inicio_video": 1390.94,
+   "inicio_video": 1392.44,
    "largo": 207.26,
    "escenas": [
     {
@@ -1228,7 +1228,7 @@
    "persona": "Belén",
    "tema": "Despliegue y fallas",
    "parte": "Despliegue",
-   "inicio_video": 1597.8,
+   "inicio_video": 1599.3,
    "largo": 106.86,
    "escenas": [
     {
@@ -1321,7 +1321,7 @@
    "persona": "Miri",
    "tema": "Incentivos y cierre",
    "parte": "Incentivos",
-   "inicio_video": 1704.26,
+   "inicio_video": 1705.76,
    "largo": 203.86,
    "escenas": [
     {
