@@ -1,6 +1,6 @@
 {
  "titulo": "DonaTrack · entrega final · Grupo 5",
- "largo": 1421.38,
+ "largo": 1460.06,
  "palabras_por_seg": 2.8,
  "tramos": [
   {
@@ -1014,7 +1014,7 @@
    "tema": "El dominio, el código y las pruebas",
    "parte": "Código",
    "inicio_video": 1194.86,
-   "largo": 210.62,
+   "largo": 249.3,
    "escenas": [
     {
      "id": "persona-aylen",
@@ -1047,23 +1047,28 @@
      "largo": 21.5
     },
     {
-     "id": "codigo-puertos",
+     "id": "incentivos-reglas",
      "inicio": 98.58,
+     "largo": 39
+    },
+    {
+     "id": "codigo-puertos",
+     "inicio": 137.26,
      "largo": 30
     },
     {
      "id": "traza",
-     "inicio": 128.26,
+     "inicio": 166.94,
      "largo": 34.5
     },
     {
      "id": "codigo-traza",
-     "inicio": 162.44,
+     "inicio": 201.12,
      "largo": 7.5
     },
     {
      "id": "pruebas",
-     "inicio": 169.62,
+     "inicio": 208.3,
      "largo": 41
     }
    ],
@@ -1136,72 +1141,90 @@
     },
     {
      "inicio": 98.58,
+     "dur": 13,
+     "dice": "Las misiones se agrupan en tres categorías: colaborador, sostenedor y transformador. Cada una tiene dos misiones, y cada misión da su insignia, como Racha Inicial por donar tres meses seguidos.",
+     "pantalla": "Tres categorías, con dos misiones e insignias cada una"
+    },
+    {
+     "inicio": 111.58,
+     "dur": 11.5,
+     "dice": "Cuando completa todas las misiones de su categoría, el donante sube a la siguiente. Cada misión cumplida y cada ascenso le llegan como aviso, por Notificaciones.",
+     "pantalla": "Con todas sus misiones completas, sube de categoría"
+    },
+    {
+     "inicio": 123.08,
+     "dur": 14.5,
+     "dice": "Y hay tareas programadas: el último día del mes se arma el ranking de donantes, el primero se revisan las rachas, y todos los días a las ocho se avisa a quien dejó de donar.",
+     "pantalla": "Ranking, rachas e inactividad, en tareas programadas"
+    },
+    {
+     "inicio": 137.26,
      "dur": 9,
      "dice": "Cada servicio sigue la misma forma: controladores que solo reciben y responden, servicios con la lógica y puertos hacia afuera.",
      "pantalla": "Controladores, servicios y puertos hacia afuera"
     },
     {
-     "inicio": 107.58,
+     "inicio": 146.26,
      "dur": 9,
      "dice": "Un ejemplo en el cliente liviano. Las pantallas piden los datos a un puerto, que tiene dos implementaciones.",
      "pantalla": "Las pantallas piden datos a un «puerto»"
     },
     {
-     "inicio": 116.58,
+     "inicio": 155.26,
      "dur": 12,
      "dice": "Una devuelve datos de ejemplo y la otra llama a la API real. Una propiedad elige cuál se carga, así hicimos las pantallas antes que las APIs.",
      "pantalla": "Una de ejemplo y otra REST: una propiedad elige"
     },
     {
-     "inicio": 128.26,
+     "inicio": 166.94,
      "dur": 8,
      "dice": "Con tantos servicios, seguir un pedido era difícil. Un error en Notificaciones podía venir de un clic en el cliente.",
      "pantalla": "Seguir un pedido entre servicios era difícil"
     },
     {
-     "inicio": 136.26,
+     "inicio": 174.94,
      "dur": 11,
      "dice": "Por eso cada pedido lleva un identificador de traza. Lo crea el cliente liviano, lo propaga el gateway y viaja también en los mensajes.",
      "pantalla": "Cada pedido lleva un «identificador de traza»"
     },
     {
-     "inicio": 147.26,
+     "inicio": 185.94,
      "dur": 7.5,
      "dice": "En Grafana se busca ese identificador y aparecen los registros del gateway y de Donaciones.",
      "pantalla": "En Grafana: los registros del gateway y de Donaciones"
     },
     {
-     "inicio": 154.76,
+     "inicio": 193.44,
      "dur": 8,
      "dice": "Quedó a medias: en varios consumidores de mensajes, entre ellos Incentivos, la traza todavía se corta.",
      "pantalla": "A medias: en varios consumidores la traza se corta"
     },
     {
-     "inicio": 162.44,
+     "inicio": 201.12,
      "dur": 7.5,
      "dice": "Acá el gateway copia el identificador en el pedido que le manda al servicio.",
      "pantalla": "El gateway copia la traza al pedido del servicio"
     },
     {
-     "inicio": 169.62,
+     "inicio": 208.3,
      "dur": 10,
      "dice": "Las pruebas van en capas. Unitarias para la lógica, y con Testcontainers probamos contra un PostgreSQL y un RabbitMQ de verdad.",
      "pantalla": "Unitarias, y Testcontainers contra bases y colas reales"
     },
     {
-     "inicio": 179.62,
+     "inicio": 218.3,
      "dur": 10,
      "dice": "Las pruebas de contrato comparan la API de cada servicio con su especificación. Si alguien cambia un campo, la prueba falla.",
      "pantalla": "Contrato: la API contra su especificación OpenAPI"
     },
     {
-     "inicio": 189.62,
+     "inicio": 228.3,
      "dur": 8.5,
      "dice": "Y una prueba de punta a punta levanta todo con Docker y recorre los flujos principales.",
      "pantalla": "Punta a punta: todo levantado con Docker"
     },
     {
-     "inicio": 198.12,
+     "inicio": 236.8,
      "dur": 12.5,
      "dice": "Además documentamos veintiún casos de prueba: quince se recorren sobre el sitio y seis corren solos. Lo que vieron en la demo sale de esos casos. Cierra Tade.",
      "pantalla": "21 casos documentados: 15 sobre el sitio y 6 automáticos"
@@ -1213,7 +1236,7 @@
    "persona": "Tade",
    "tema": "Cierre",
    "parte": "Cierre",
-   "inicio_video": 1404.88,
+   "inicio_video": 1443.56,
    "largo": 16.5,
    "escenas": [
     {
