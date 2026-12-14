@@ -1,0 +1,35 @@
+{
+  "titulo": "Plataforma de donaciones · ejemplo",
+  "generado": "2026-12-14",
+  "palabras_por_seg": 2.3,
+  "tramos": [
+    {
+      "id": "t1-ana",
+      "persona": "Ana",
+      "tema": "Cómo llega una donación al depósito",
+      "parte": "Recorrido",
+      "largo": 40.0,
+      "frases": [
+        { "inicio": 0.0, "dur": 7.5, "dice": "Todo empieza cuando una persona ofrece lo que tiene en casa y elige un punto de entrega cercano.", "pantalla": "Ofrecer y elegir punto de entrega" },
+        { "inicio": 8.5, "dur": 6.0, "dice": "El sistema le avisa a la organización y reserva un lugar en el depósito.", "pantalla": "Aviso y reserva de lugar" },
+        { "inicio": 15.5, "dur": 7.0, "dice": "Cuando el camión pasa a buscarla, cada caja queda registrada con su código y su peso.", "pantalla": "Cada caja con código y peso" },
+        { "inicio": 24.0, "dur": 6.5, "dice": "En el depósito se revisa el contenido y se separa lo que no está en condiciones.", "pantalla": "Revisión y descarte" },
+        { "inicio": 32.0, "dur": 6.0, "dice": "Al final, la persona recibe un mensaje con el destino de su donación.", "pantalla": "El donante ve el destino" }
+      ]
+    },
+    {
+      "id": "t2-bruno",
+      "persona": "Bruno",
+      "tema": "Puntos y niveles para quien dona seguido",
+      "parte": "Fidelización",
+      "largo": 36.0,
+      "frases": [
+        { "inicio": 0.0, "dur": 6.5, "dice": "Cada donación entregada suma puntos, y los puntos se acumulan en el perfil de quien dona.", "pantalla": "Cada entrega suma puntos" },
+        { "inicio": 7.5, "dur": 7.0, "dice": "Con cierta cantidad de puntos se sube de nivel, y cada nivel muestra un reconocimiento distinto.", "pantalla": "Niveles y reconocimientos" },
+        { "inicio": 16.0, "dur": 5.0, "dice": "Los puntos nunca se cargan dos veces para la misma entrega.", "pantalla": "Sin puntos repetidos" },
+        { "inicio": 22.5, "dur": 6.5, "dice": "Si una entrega se anula, los puntos se descuentan y el nivel se recalcula solo.", "pantalla": "Anular descuenta y recalcula" },
+        { "inicio": 30.0, "dur": 5.0, "dice": "Así la organización sabe quién la acompaña todo el año.", "pantalla": "Quién acompaña todo el año" }
+      ]
+    }
+  ]
+}

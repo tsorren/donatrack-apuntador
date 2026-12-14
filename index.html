@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El apuntador</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  :root { --fondo:#fbf2d3; --sup:#fffaea; --tinta:#2a2a22; --suave:#5d5c4c; --verde:#2a7035; --hoja:#8fcb4a;
+          --zanahoria:#ef7a16; --rojo:#962f16; --borde:#e6dcb8; --hundido:#efe6c4; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--fondo); color: var(--tinta); font: 16px/1.4 "DM Sans", system-ui, sans-serif; }
+  h1, h2, #cuenta, #pantalla { font-family: Archivo, sans-serif; font-stretch: 125%; font-weight: 800; }
+  header { display: flex; align-items: center; gap: 12px 16px; flex-wrap: wrap; padding: 12px 20px; }
+  h1 { font-size: 22px; margin: 0 auto 0 0; }
+  h2 { font-size: 15px; margin: 0 0 6px; }
+  select { font: inherit; padding: 6px 8px; border: 1px solid var(--borde); border-radius: 8px; background: var(--sup); color: var(--tinta); max-width: 100%; }
+  #tramo { max-width: 420px; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 16px; padding: 0 20px 20px; }
+  .izq, aside { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .caja { background: var(--sup); border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; }
+  .b { display: inline-block; font: 700 15px "DM Sans", sans-serif; padding: 9px 14px; border-radius: 10px; border: 2px solid var(--verde);
+       background: var(--sup); color: var(--verde); cursor: pointer; text-decoration: none; }
+  .b.principal { background: var(--verde); color: #fff; }
+  .b:disabled, label.b:has(:disabled) { opacity: .45; cursor: not-allowed; }
+
+  /* vista previa del video o, sin video, la idea de la banda */
+  #pantalla-box { position: relative; height: 34vh; min-height: 220px; max-width: 100%; aspect-ratio: 16 / 9; margin: 0 auto;
+                  background: var(--sup); border: 1px solid var(--borde); border-radius: 12px; overflow: hidden; display: grid; place-items: center; }
+  #previa { width: 100%; height: 100%; object-fit: contain; background: #000; }
+  #pantalla { margin: 0; padding: 0 28px; font-size: 30px; line-height: 1.2; text-align: center; }
+  #sin-video { position: absolute; top: 8px; left: 12px; right: 12px; font-size: 13px; color: var(--suave); }
+
+  /* apuntador */
+  #apuntador { min-height: 250px; display: flex; flex-direction: column; gap: 10px; border-left: 8px solid var(--hoja); }
+  .fila { display: flex; justify-content: space-between; font-size: 15px; color: var(--suave); }
+  #faltan { font-weight: 700; color: var(--tinta); }
+  #actual { font-size: 38px; line-height: 1.2; font-weight: 500; }
+  #actual.silencio { color: var(--suave); font-style: italic; }
+  #barra { height: 8px; background: var(--hundido); border-radius: 4px; overflow: hidden; }
+  #barra i { display: block; height: 100%; width: 0; background: var(--hoja); }
+  #siguiente { font-size: 21px; color: var(--suave); opacity: .8; }
+
+  /* línea de tiempo */
+  #linea { position: relative; height: 44px; background: var(--hundido); border-radius: 8px; overflow: hidden; }
+  #linea button { position: absolute; top: 5px; bottom: 5px; border: 0; border-radius: 4px; padding: 0 5px; background: #dcebc6; color: var(--tinta);
+                  font: 12px "DM Sans", sans-serif; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: pointer; }
+  #linea button.activa { background: var(--hoja); }
+  #cursor { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--rojo); pointer-events: none; z-index: 1; }
+
+  /* cámara */
+  #cam-box { position: relative; aspect-ratio: 16 / 9; background: var(--tinta); border-radius: 12px; overflow: hidden; }
+  #cam { width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); } /* espejo solo en la vista; se graba el stream crudo */
+  #guia { position: absolute; top: 3%; left: 50%; height: 94%; aspect-ratio: 1; transform: translateX(-50%);
+          border: 3px dashed rgba(255, 250, 234, .9); border-radius: 18%; pointer-events: none; }
+  #guia span { position: absolute; bottom: 6px; left: 0; right: 0; text-align: center; font-size: 12px; color: #fff; text-shadow: 0 1px 2px #000; }
+  #nivel { height: 10px; background: var(--hundido); border-radius: 5px; overflow: hidden; }
+  #nivel i { display: block; height: 100%; width: 0; background: var(--verde); transition: width .05s; }
+  #dispositivos { display: flex; flex-direction: column; gap: 6px; }
+  #aviso { margin: 0; color: var(--rojo); font-size: 14px; }
+  #aviso:empty { display: none; }
+  .botones { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  #grabando { color: var(--rojo); font-weight: 700; }
+  .consejos ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--suave); }
+
+  #cuenta { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(251, 242, 211, .85);
+            font-size: 220px; color: var(--zanahoria); z-index: 9; }
+</style>
+</head>
+<body>
+<header>
+  <h1>El apuntador</h1>
+  <label>Tramo <select id="tramo"></select></label>
+  <label class="b">Elegir video del tramo (opcional)<input type="file" id="archivo" accept="video/*" hidden></label>
+</header>
+
+<main>
+  <section class="izq">
+    <div id="pantalla-box">
+      <video id="previa" playsinline hidden></video>
+      <small id="sin-video">Sin video: se muestra la idea de la banda. El video que elijas no sale de tu computadora.</small>
+      <p id="pantalla"></p>
+    </div>
+    <div id="apuntador" class="caja" aria-live="polite">
+      <div class="fila"><span id="reloj">0:00 / 0:00</span><span id="faltan"></span></div>
+      <div id="actual"></div>
+      <div id="barra"><i></i></div>
+      <div id="siguiente"></div>
+    </div>
+    <div id="linea" title="Clic en una frase: ensayar desde ahí"><div id="cursor"></div></div>
+  </section>
+
+  <aside>
+    <div id="cam-box">
+      <video id="cam" autoplay muted playsinline></video>
+      <div id="guia"><span>tu cara adentro del cuadrado</span></div>
+    </div>
+    <div id="nivel" title="Nivel del micrófono"><i></i></div>
+    <div id="dispositivos">
+      <select id="sel-cam" hidden aria-label="Cámara"></select>
+      <select id="sel-mic" hidden aria-label="Micrófono"></select>
+    </div>
+    <p id="aviso"></p>
+    <div class="botones">
+      <button id="ensayar" class="b">Ensayar sin grabar</button>
+      <button id="grabar" class="b principal" disabled>Grabar</button>
+      <button id="parar" class="b" hidden>Parar</button>
+      <a id="descargar" class="b principal" hidden>Descargar</a>
+      <button id="otra" class="b" hidden>Grabar de nuevo</button>
+      <span id="grabando" hidden>● grabando</span>
+    </div>
+    <div class="caja consejos">
+      <h2>Antes de grabar</h2>
+      <ul>
+        <li>Auriculares puestos: el video suena y el micrófono no lo tiene que levantar.</li>
+        <li>Luz de frente, nunca a tu espalda.</li>
+        <li>Mirá a la cámara al empezar cada frase.</li>
+        <li>Si te trabás, seguí: se puede regrabar el tramo entero.</li>
+      </ul>
+    </div>
+  </aside>
+</main>
+
+<div id="cuenta" hidden></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const tipos = ['video/webm;codecs=vp9,opus', 'video/webm;codecs=vp8,opus', 'video/webm', 'video/mp4'];
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+const muestras = new Uint8Array(512);
+let tramos = [], tramo, modo = 'quieto', t0 = 0, base = 0;
+let stream, ctx, analizador, fuente, grabador, trozos = [], urlVideo, urlDescarga;
+
+// El reloj manda: performance.now() desde el arranque; el video lo sigue a él.
+const corriendo = () => modo === 'ensayo' || modo === 'grabando';
+const ahora = () => corriendo() ? base + (performance.now() - t0) / 1000 : base;
+
+async function cargar() {
+  try {
+    const r = await fetch('tramos.json', { cache: 'no-cache' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const datos = await r.json();
+    tramos = datos.tramos;
+    document.title = 'El apuntador · ' + datos.titulo;
+  } catch (e) {
+    $('aviso').textContent = 'No se pudo leer tramos.json (' + e.message + ').';
+    return;
+  }
+  for (const t of tramos) $('tramo').add(new Option(`${t.persona} · ${t.tema}`, t.id));
+  const pedido = new URLSearchParams(location.search).get('tramo');
+  if (tramos.some(t => t.id === pedido)) $('tramo').value = pedido;
+  elegir();
+}
+
+function elegir() {
+  tramo = tramos.find(t => t.id === $('tramo').value);
+  history.replaceState(null, '', '?tramo=' + encodeURIComponent(tramo.id));
+  $('linea').querySelectorAll('button').forEach(b => b.remove());
+  for (const f of tramo.frases) {
+    const b = document.createElement('button');
+    b.style.left = f.inicio / tramo.largo * 100 + '%';
+    b.style.width = f.dur / tramo.largo * 100 + '%';
+    b.textContent = f.dice;
+    b.title = `${mmss(f.inicio)} · ${f.dice}`;
+    b.onclick = () => { if (modo === 'quieto' || modo === 'ensayo') ensayar(f.inicio); };
+    $('linea').append(b);
+  }
+  base = 0;
+  ponerModo('quieto');
+}
+
+function ponerModo(m) {
+  modo = m;
+  const ocupado = ['cuenta', 'ensayo', 'grabando', 'parando'].includes(m);
+  $('ensayar').hidden = $('grabar').hidden = ocupado || m === 'listo';
+  $('parar').hidden = !corriendo();
+  $('descargar').hidden = $('otra').hidden = m !== 'listo';
+  $('grabando').hidden = m !== 'grabando';
+  $('tramo').disabled = $('archivo').disabled = $('sel-cam').disabled = $('sel-mic').disabled = ocupado;
+}
+
+function mostrar(t) {
+  const fs = tramo.frases;
+  const actual = fs.find(f => t >= f.inicio && t < f.inicio + f.dur);
+  const prox = fs.find(f => f.inicio > t);
+  $('actual').textContent = actual ? actual.dice : '(silencio)';
+  $('actual').classList.toggle('silencio', !actual);
+  $('barra').firstElementChild.style.width = actual ? (t - actual.inicio) / actual.dur * 100 + '%' : '0';
+  $('siguiente').textContent = prox ? 'Después: ' + prox.dice : 'Fin del tramo.';
+  $('faltan').textContent = prox ? `faltan ${Math.ceil(prox.inicio - t)} s` : '';
+  $('pantalla').textContent = actual ? actual.pantalla : '';
+  $('reloj').textContent = `${mmss(Math.min(t, tramo.largo))} / ${mmss(tramo.largo)}`;
+  $('cursor').style.left = Math.min(t / tramo.largo, 1) * 100 + '%';
+  $('linea').querySelectorAll('button').forEach((b, i) => b.classList.toggle('activa', fs[i] === actual));
+}
+
+function arrancar(desde) {
+  base = desde;
+  t0 = performance.now();
+  if (urlVideo) { $('previa').currentTime = desde; $('previa').play().catch(() => {}); }
+}
+
+function ensayar(desde) {
+  ctx?.resume();
+  ponerModo('ensayo');
+  arrancar(desde);
+}
+
+async function grabar() {
+  ctx?.resume();
+  base = 0;
+  ponerModo('cuenta');
+  $('cuenta').hidden = false;
+  for (const n of [3, 2, 1]) {
+    $('cuenta').textContent = n;
+    await new Promise(r => setTimeout(r, 1000));
+  }
+  $('cuenta').hidden = true;
+  trozos = [];
+  const tipo = tipos.find(t => MediaRecorder.isTypeSupported(t)) || '';
+  grabador = new MediaRecorder(stream, { mimeType: tipo, videoBitsPerSecond: 2500000 });
+  grabador.ondataavailable = e => { if (e.data.size) trozos.push(e.data); };
+  grabador.onstop = () => {
+    if (urlDescarga) URL.revokeObjectURL(urlDescarga);
+    urlDescarga = URL.createObjectURL(new Blob(trozos, { type: grabador.mimeType }));
+    const ext = grabador.mimeType.includes('mp4') ? 'mp4' : 'webm';
+    $('descargar').href = urlDescarga;
+    $('descargar').download = `tramo-${tramo.id}-${tramo.persona.replace(/\s+/g, '-')}.${ext}`;
+    ponerModo('listo');
+  };
+  grabador.start(1000);
+  ponerModo('grabando');
+  arrancar(0);
+}
+
+function parar() {
+  $('previa').pause();
+  const grababa = modo === 'grabando';
+  base = 0;
+  ponerModo(grababa ? 'parando' : 'quieto');
+  if (grababa) grabador.stop(); // onstop pasa a 'listo'
+}
+
+async function iniciarCamara() {
+  stream?.getTracks().forEach(t => t.stop());
+  const cam = $('sel-cam').value, mic = $('sel-mic').value;
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({
+      video: { width: 1280, height: 720, ...(cam && { deviceId: { exact: cam } }) },
+      audio: { echoCancellation: true, noiseSuppression: true, ...(mic && { deviceId: { exact: mic } }) },
+    });
+  } catch (e) {
+    stream = null;
+    $('grabar').disabled = $('otra').disabled = true;
+    $('aviso').textContent = 'No se pudo abrir la cámara o el micrófono (' + e.message + '). Revisá los permisos del navegador y recargá.';
+    return;
+  }
+  $('cam').srcObject = stream;
+  ctx ??= new AudioContext();
+  analizador ??= Object.assign(ctx.createAnalyser(), { fftSize: 512 });
+  fuente?.disconnect();
+  fuente = ctx.createMediaStreamSource(stream);
+  fuente.connect(analizador); // sin conectar a destination: no se escucha a sí mismo
+  // Las etiquetas de los dispositivos solo vienen completas después del permiso.
+  const disp = await navigator.mediaDevices.enumerateDevices();
+  for (const [sel, tipo, pista, nombre] of [
+    [$('sel-cam'), 'videoinput', stream.getVideoTracks()[0], 'Cámara'],
+    [$('sel-mic'), 'audioinput', stream.getAudioTracks()[0], 'Micrófono'],
+  ]) {
+    const lista = disp.filter(d => d.kind === tipo);
+    sel.replaceChildren(...lista.map((d, i) => new Option(d.label || `${nombre} ${i + 1}`, d.deviceId)));
+    sel.value = pista?.getSettings().deviceId ?? '';
+    sel.hidden = lista.length < 2;
+  }
+  $('grabar').disabled = $('otra').disabled = false;
+  $('aviso').textContent = '';
+}
+
+function nivel() {
+  if (!analizador) return;
+  analizador.getByteTimeDomainData(muestras);
+  let pico = 0;
+  for (const m of muestras) pico = Math.max(pico, Math.abs(m - 128));
+  $('nivel').firstElementChild.style.width = Math.min(100, pico / 128 * 140) + '%';
+}
+
+// Un solo bucle con setInterval: sigue andando aunque la pestaña quede de fondo.
+setInterval(() => {
+  nivel();
+  if (!tramo) return;
+  const t = ahora();
+  mostrar(t);
+  if (!corriendo()) return;
+  if (t >= tramo.largo + 1) return parar();
+  const v = $('previa');
+  if (urlVideo && t < v.duration && Math.abs(v.currentTime - t) > 0.3) v.currentTime = t;
+}, 50);
+
+$('tramo').onchange = elegir;
+$('ensayar').onclick = () => ensayar(0);
+$('grabar').onclick = $('otra').onclick = grabar;
+$('parar').onclick = parar;
+$('sel-cam').onchange = $('sel-mic').onchange = iniciarCamara;
+$('archivo').onchange = () => {
+  const f = $('archivo').files[0];
+  if (!f) return;
+  if (urlVideo) URL.revokeObjectURL(urlVideo);
+  urlVideo = URL.createObjectURL(f); // el video queda en la computadora: no se sube a ningún lado
+  $('previa').src = urlVideo;
+  $('previa').hidden = false;
+  $('pantalla').hidden = $('sin-video').hidden = true;
+};
+addEventListener('pointerdown', () => ctx?.resume());
+
+cargar();
+iniciarCamara();
+</script>
+</body>
+</html>
