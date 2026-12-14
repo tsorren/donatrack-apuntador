@@ -1,6 +1,6 @@
 {
  "titulo": "DonaTrack · entrega final · Grupo 5",
- "largo": 1422.98,
+ "largo": 1437.48,
  "palabras_por_seg": 2.3,
  "tramos": [
   {
@@ -583,7 +583,7 @@
    "tema": "La organización pide, la donante se suma",
    "parte": "Demo",
    "inicio_video": 754.52,
-   "largo": 120.22,
+   "largo": 134.72,
    "escenas": [
     {
      "id": "persona-sofi",
@@ -608,7 +608,7 @@
     {
      "id": "alta-donante",
      "inicio": 74.22,
-     "largo": 46
+     "largo": 60.5
     }
    ],
    "frases": [
@@ -668,15 +668,15 @@
     },
     {
      "inicio": 99.72,
-     "dur": 10,
-     "dice": "Al terminar, entra directo a su inicio. No hay otro paso: toda cuenta nueva nace como donante.",
-     "pantalla": "Entra directo a su inicio: «Hola, Valeria»"
+     "dur": 21,
+     "dice": "Después elige qué es, en este caso persona donante, y completa su perfil con sus datos de contacto.",
+     "pantalla": "Elige Persona donante y completa su perfil"
     },
     {
-     "inicio": 109.72,
-     "dur": 10.5,
-     "dice": "Desde acá ve sus donaciones y sus misiones. Cómo llega una donación a quien la necesita lo cuenta Belén.",
-     "pantalla": "Desde acá dona y sigue sus «Misiones»"
+     "inicio": 120.72,
+     "dur": 14,
+     "dice": "Y listo, ya es donante: toda cuenta nueva nace con ese rol. Cómo llega una donación a quien la necesita lo cuenta Belén.",
+     "pantalla": "Toda cuenta nueva nace como donante"
     }
    ]
   },
@@ -685,7 +685,7 @@
    "persona": "Belén",
    "tema": "La asignación",
    "parte": "Demo",
-   "inicio_video": 874.42,
+   "inicio_video": 888.92,
    "largo": 126.86,
    "escenas": [
     {
@@ -784,7 +784,7 @@
    "persona": "Martín",
    "tema": "El camión, la ruta y la recepción",
    "parte": "Demo",
-   "inicio_video": 1000.96,
+   "inicio_video": 1015.46,
    "largo": 140.72,
    "escenas": [
     {
@@ -899,7 +899,7 @@
    "persona": "Anush",
    "tema": "Avisos y misiones",
    "parte": "Demo",
-   "inicio_video": 1141.36,
+   "inicio_video": 1155.86,
    "largo": 127.82,
    "escenas": [
     {
@@ -1013,7 +1013,7 @@
    "persona": "Aylén",
    "tema": "El código y las pruebas",
    "parte": "Código",
-   "inicio_video": 1268.86,
+   "inicio_video": 1283.36,
    "largo": 135.72,
    "escenas": [
     {
@@ -1128,7 +1128,7 @@
    "persona": "Tade",
    "tema": "Cierre",
    "parte": "Cierre",
-   "inicio_video": 1403.98,
+   "inicio_video": 1418.48,
    "largo": 19,
    "escenas": [
     {
