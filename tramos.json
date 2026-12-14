@@ -1,6 +1,6 @@
 {
  "titulo": "DonaTrack · entrega final · Grupo 5",
- "largo": 1437.48,
+ "largo": 1440.98,
  "palabras_por_seg": 2.3,
  "tramos": [
   {
@@ -9,7 +9,7 @@
    "tema": "El problema y la arquitectura",
    "parte": "Apertura",
    "inicio_video": 0,
-   "largo": 264.18,
+   "largo": 260.18,
    "escenas": [
     {
      "id": "titulo",
@@ -49,7 +49,7 @@
     {
      "id": "codigo-bases",
      "inicio": 236.18,
-     "largo": 28
+     "largo": 24
     }
    ],
    "frases": [
@@ -169,12 +169,12 @@
     },
     {
      "inicio": 236.18,
-     "dur": 17,
-     "dice": "En el script que crea las bases se ve: una base por servicio con su dueño, más las de Keycloak y el cliente liviano. La de Logística queda para cuando corre con PostgreSQL.",
+     "dur": 13,
+     "dice": "En el script que crea las bases se ve: una base por servicio con su dueño, más las de Keycloak y el cliente liviano.",
      "pantalla": "Una base por servicio, con su dueño"
     },
     {
-     "inicio": 253.18,
+     "inicio": 249.18,
      "dur": 11,
      "dice": "Y al resto se le quita el permiso de conectarse. Nico sigue con cómo se avisan los servicios entre sí.",
      "pantalla": "Nadie más se puede conectar"
@@ -186,7 +186,7 @@
    "persona": "Nico",
    "tema": "Mensajería: que nada se pierda ni se repita",
    "parte": "Diseño",
-   "inicio_video": 263.86,
+   "inicio_video": 259.86,
    "largo": 180.9,
    "escenas": [
     {
@@ -324,8 +324,8 @@
    "persona": "Miri",
    "tema": "Seguridad y la puerta de entrada",
    "parte": "Diseño",
-   "inicio_video": 444.44,
-   "largo": 134.22,
+   "inicio_video": 440.44,
+   "largo": 135.72,
    "escenas": [
     {
      "id": "persona-miri",
@@ -335,21 +335,21 @@
     {
      "id": "sesion",
      "inicio": 6.68,
-     "largo": 51
+     "largo": 52.5
     },
     {
      "id": "codigo-humo",
-     "inicio": 57.36,
+     "inicio": 58.86,
      "largo": 16
     },
     {
      "id": "limite",
-     "inicio": 73.04,
+     "inicio": 74.54,
      "largo": 49
     },
     {
      "id": "codigo-limite",
-     "inicio": 121.72,
+     "inicio": 123.22,
      "largo": 12.5
     }
    ],
@@ -362,66 +362,66 @@
     },
     {
      "inicio": 6.68,
-     "dur": 9,
-     "dice": "Hay cuatro tipos de cuenta: donante, organización, administración y los propios servicios. Cada una puede hacer cosas distintas.",
+     "dur": 10.5,
+     "dice": "Hay cuatro tipos de cuenta que entran al sistema: donante, organización, administración y los propios servicios. Cada una puede hacer cosas distintas.",
      "pantalla": "Donante, organización, administración y servicios"
     },
     {
-     "inicio": 15.68,
+     "inicio": 17.18,
      "dur": 11.5,
      "dice": "Para no programar el ingreso en cada servicio, la identidad la maneja Keycloak. El cliente liviano inicia la sesión con él.",
      "pantalla": "La identidad la maneja Keycloak"
     },
     {
-     "inicio": 27.18,
+     "inicio": 28.68,
      "dur": 8,
      "dice": "Keycloak devuelve un token firmado con los roles, y cada pedido lleva ese token.",
      "pantalla": "Un token firmado con los roles viaja en cada pedido"
     },
     {
-     "inicio": 35.18,
+     "inicio": 36.68,
      "dur": 12,
      "dice": "El gateway lo valida primero y cada servicio lo vuelve a validar. Si alguien saltea el gateway, el servicio igual lo rechaza.",
      "pantalla": "Lo valida el gateway y lo vuelve a validar cada servicio"
     },
     {
-     "inicio": 47.18,
+     "inicio": 48.68,
      "dur": 10.5,
      "dice": "Lo que aceptamos: un poco de trabajo de más en cada pedido, y que sin Keycloak nadie pueda iniciar sesión.",
      "pantalla": "Lo que aceptamos: sin Keycloak, nadie inicia sesión"
     },
     {
-     "inicio": 57.36,
+     "inicio": 58.86,
      "dur": 16,
      "dice": "Lo probamos con un script sobre el despliegue en Swarm, con la validación encendida. Sin token, cuatrocientos uno. Con administración, doscientos. Con un token válido sin el rol, cuatrocientos tres.",
      "pantalla": "En Swarm: sin token 401, administración 200, sin el rol 403"
     },
     {
-     "inicio": 73.04,
+     "inicio": 74.54,
      "dur": 12,
      "dice": "El gateway también limita cuántos pedidos puede hacer cada cuenta por minuto. Así un error o un abuso no tira todo el sistema.",
      "pantalla": "El gateway limita los pedidos por minuto"
     },
     {
-     "inicio": 85.04,
+     "inicio": 86.54,
      "dur": 13,
      "dice": "El problema apareció con las réplicas. Con dos copias del gateway, si cada una cuenta en su memoria, el límite real es el doble.",
      "pantalla": "Con dos réplicas, cada una cuenta aparte: el límite se duplica"
     },
     {
-     "inicio": 98.04,
+     "inicio": 99.54,
      "dur": 12,
      "dice": "Por eso el contador vive en Redis, compartido por todas las copias. Hay un solo cupo, entre por donde entre el pedido.",
      "pantalla": "El contador vive en «Redis», compartido"
     },
     {
-     "inicio": 110.04,
+     "inicio": 111.54,
      "dur": 12,
      "dice": "A cambio, dependemos de Redis. Si no responde, el gateway deja pasar los pedidos sin contarlos: preferimos eso a cortar el sitio.",
      "pantalla": "A cambio: si Redis no responde, los pedidos pasan sin contar"
     },
     {
-     "inicio": 121.72,
+     "inicio": 123.22,
      "dur": 12.5,
      "dice": "Son trescientas lecturas y sesenta escrituras por minuto por usuario, y un cupo más chico por dirección. Ber cuenta cómo lo desplegamos.",
      "pantalla": "300 lecturas y 60 escrituras por minuto por usuario"
@@ -433,8 +433,8 @@
    "persona": "Ber",
    "tema": "Despliegue, réplicas y fallas",
    "parte": "Diseño",
-   "inicio_video": 578.34,
-   "largo": 176.5,
+   "inicio_video": 575.84,
+   "largo": 182.5,
    "escenas": [
     {
      "id": "persona-ber",
@@ -464,11 +464,11 @@
     {
      "id": "azure",
      "inicio": 130.9,
-     "largo": 34.5
+     "largo": 40.5
     },
     {
      "id": "parte-2",
-     "inicio": 165,
+     "inicio": 171,
      "largo": 11.5
     }
    ],
@@ -565,12 +565,12 @@
     },
     {
      "inicio": 155.4,
-     "dur": 10,
-     "dice": "Lo que resignamos: RabbitMQ no tiene volumen. Si se reinicia, lo que esperaba en una cola se pierde.",
+     "dur": 16,
+     "dice": "Lo que resignamos: RabbitMQ no tiene volumen. La bandeja de salida cubre la caída de un servicio, no la de RabbitMQ: si se reinicia, lo que esperaba en una cola se pierde.",
      "pantalla": "Lo que resignamos: RabbitMQ sin volumen"
     },
     {
-     "inicio": 165,
+     "inicio": 171,
      "dur": 11.5,
      "dice": "Ahora vamos a la demo, que arranca Sofi. Vamos a seguir una donación desde que un comedor la pide hasta que la recibe.",
      "pantalla": ""
@@ -582,7 +582,7 @@
    "persona": "Sofi",
    "tema": "La organización pide, la donante se suma",
    "parte": "Demo",
-   "inicio_video": 754.52,
+   "inicio_video": 758.02,
    "largo": 134.72,
    "escenas": [
     {
@@ -685,7 +685,7 @@
    "persona": "Belén",
    "tema": "La asignación",
    "parte": "Demo",
-   "inicio_video": 888.92,
+   "inicio_video": 892.42,
    "largo": 126.86,
    "escenas": [
     {
@@ -784,7 +784,7 @@
    "persona": "Martín",
    "tema": "El camión, la ruta y la recepción",
    "parte": "Demo",
-   "inicio_video": 1015.46,
+   "inicio_video": 1018.96,
    "largo": 140.72,
    "escenas": [
     {
@@ -899,7 +899,7 @@
    "persona": "Anush",
    "tema": "Avisos y misiones",
    "parte": "Demo",
-   "inicio_video": 1155.86,
+   "inicio_video": 1159.36,
    "largo": 127.82,
    "escenas": [
     {
@@ -950,7 +950,7 @@
      "inicio": 21.86,
      "dur": 8,
      "dice": "Lucía tiene una novedad en la campanita.",
-     "pantalla": "Lucía tiene una «novedad»"
+     "pantalla": "Lucía tiene una novedad en la campanita"
     },
     {
      "inicio": 29.86,
@@ -1013,7 +1013,7 @@
    "persona": "Aylén",
    "tema": "El código y las pruebas",
    "parte": "Código",
-   "inicio_video": 1283.36,
+   "inicio_video": 1286.86,
    "largo": 135.72,
    "escenas": [
     {
@@ -1128,7 +1128,7 @@
    "persona": "Tade",
    "tema": "Cierre",
    "parte": "Cierre",
-   "inicio_video": 1418.48,
+   "inicio_video": 1421.98,
    "largo": 19,
    "escenas": [
     {
