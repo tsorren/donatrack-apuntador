@@ -102,6 +102,15 @@ const revisarLayout = page => page.evaluate(() => {
     await page.setInputFiles('#archivo', destino);
     ok(await page.isVisible('#previa') && await page.isHidden('#pantalla'), 'con video elegido se ve el video y no el texto');
 
+    // 6. El video sigue al reloj al ensayar
+    await page.reload();
+    await page.setInputFiles('#archivo', destino);
+    await page.click('#ensayar');
+    await page.waitForTimeout(1500);
+    const v = await page.evaluate(() => ({ pausado: previa.paused, t: previa.currentTime }));
+    ok(!v.pausado && v.t > 1 && v.t < 2, `al ensayar el video corre con el reloj ${JSON.stringify(v)}`);
+    await page.locator('#cam-box').screenshot({ path: path.join(salida, 'camara.png') });
+
     ok(errores.length === 0, 'sin errores de consola' + (errores.length ? ': ' + errores.join(' | ') : ''));
   } catch (e) {
     ok(false, 'excepción: ' + e.message);
