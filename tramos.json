@@ -64,7 +64,7 @@
      "inicio": 17.68,
      "dur": 11,
      "dice": "En el camino intervienen varios: quien dona, la organización que recibe, quien arma la ruta y el camión que la lleva.",
-     "pantalla": "En el camino intervienen «muchas manos»"
+     "pantalla": "En el camino intervienen muchas manos"
     },
     {
      "inicio": 28.68,
@@ -88,19 +88,19 @@
      "inicio": 64.46,
      "dur": 11.5,
      "dice": "Así está armado. Todo entra por el navegador al cliente liviano, una aplicación web que arma las pantallas en el servidor.",
-     "pantalla": "Todo entra por el navegador al «Cliente Liviano»"
+     "pantalla": "Todo entra por el navegador al Cliente Liviano"
     },
     {
      "inicio": 75.96,
      "dur": 11,
      "dice": "El cliente no habla con los servicios directamente. Pasa siempre por el gateway, que es la única puerta de entrada.",
-     "pantalla": "El «API Gateway» es la única puerta de entrada"
+     "pantalla": "El API Gateway es la única puerta de entrada"
     },
     {
      "inicio": 86.96,
      "dur": 11,
      "dice": "Quién es cada uno lo resuelve Keycloak: inicia la sesión y firma un token con los roles de la cuenta.",
-     "pantalla": "«Keycloak» inicia la sesión y firma el token"
+     "pantalla": "Keycloak inicia la sesión y firma el token"
     },
     {
      "inicio": 97.96,
@@ -112,7 +112,7 @@
      "inicio": 107.14,
      "dur": 14,
      "dice": "Entre servicios la comunicación es asincrónica, por RabbitMQ: si uno está caído, el aviso lo espera en una cola. Solo el pedido del navegador es sincrónico.",
-     "pantalla": "Entre servicios, comunicación «asincrónica» por RabbitMQ"
+     "pantalla": "Entre servicios, comunicación asincrónica por RabbitMQ"
     },
     {
      "inicio": 121.14,
@@ -154,7 +154,7 @@
      "inicio": 190,
      "dur": 11,
      "dice": "Y al resto se le quita el permiso de conectarse. Nico sigue con cómo se avisan los servicios entre sí.",
-     "pantalla": "Nadie más se puede «conectar»"
+     "pantalla": "Nadie más se puede conectar"
     }
    ]
   },
@@ -238,7 +238,7 @@
      "inicio": 67.54,
      "dur": 10.5,
      "dice": "Eso nos lleva al segundo problema. RabbitMQ entrega cada mensaje por lo menos una vez, no exactamente una.",
-     "pantalla": "Un mismo aviso puede llegar «dos veces»"
+     "pantalla": "Un mismo aviso puede llegar dos veces"
     },
     {
      "inicio": 78.04,
@@ -292,7 +292,7 @@
      "inicio": 165.4,
      "dur": 14,
      "dice": "Lo que pagamos: un pedido que sigue dudoso después de varios intentos queda como fallido y alguien lo revisa a mano. Miri sigue con la seguridad.",
-     "pantalla": "Lo dudoso termina en «revisión manual»"
+     "pantalla": "Lo dudoso queda fallido y se «revisa a mano»"
     }
    ]
   },
@@ -347,7 +347,7 @@
      "inicio": 15.68,
      "dur": 11.5,
      "dice": "Para no programar el ingreso en cada servicio, la identidad la maneja Keycloak. El cliente liviano inicia la sesión con él.",
-     "pantalla": "La identidad la maneja «Keycloak»"
+     "pantalla": "La identidad la maneja Keycloak"
     },
     {
      "inicio": 27.18,
@@ -383,7 +383,7 @@
      "inicio": 85.04,
      "dur": 13,
      "dice": "El problema apareció con las réplicas. Con dos copias del gateway, si cada una cuenta en su memoria, el límite real es el doble.",
-     "pantalla": "Con dos réplicas, cada una cuenta aparte: el límite se «duplica»"
+     "pantalla": "Con dos réplicas, cada una cuenta aparte: el límite se duplica"
     },
     {
      "inicio": 98.04,
@@ -478,7 +478,7 @@
      "inicio": 41.18,
      "dur": 10.5,
      "dice": "Los cuatro servicios, el gateway y el cliente liviano corren con dos réplicas. Las bases, RabbitMQ y Keycloak, con una.",
-     "pantalla": "Servicios, gateway y cliente, con «dos réplicas»"
+     "pantalla": "Servicios, gateway y cliente, con dos réplicas"
     },
     {
      "inicio": 51.68,
@@ -496,7 +496,7 @@
      "inicio": 68.86,
      "dur": 7,
      "dice": "Una réplica muerta volvió en veintisiete segundos, sin pedidos fallidos.",
-     "pantalla": "Muerta: volvió en «27 segundos», sin pedidos fallidos"
+     "pantalla": "Matada: volvió en «27 s», sin pedidos fallidos"
     },
     {
      "inicio": 75.86,
