@@ -93,19 +93,19 @@
      "inicio": 64.46,
      "dur": 19.5,
      "dice": "Primero, quién lo usa. Un visitante sin cuenta ve las entregas y las necesidades. El donante dona y sigue sus entregas. La organización publica lo que le falta y confirma lo que recibe. Y la administración registra, aprueba y asigna.",
-     "pantalla": "Cuatro usuarios: visitante, donante, organización y administración"
+     "pantalla": "Quién lo usa: cuatro tipos de usuario"
     },
     {
      "inicio": 83.96,
      "dur": 22,
      "dice": "Lo que más pesó en el diseño: que ningún aviso se pierda ni se repita, que cada uno vea solo lo suyo, que el sistema siga si se cae una copia, y poder seguir cada pedido. Cada parte de lo que sigue trata uno de esos.",
-     "pantalla": "Lo que más pesó: confiabilidad, seguridad, disponibilidad y observabilidad"
+     "pantalla": "Lo que más pesó: cuatro atributos de calidad"
     },
     {
      "inicio": 105.96,
      "dur": 14.5,
      "dice": "Está hecho en Java con Spring Boot. Los datos van en PostgreSQL y MongoDB, los mensajes por RabbitMQ, y las cuentas las maneja Keycloak. Todo corre en contenedores Docker.",
-     "pantalla": "Java 21 y Spring Boot; PostgreSQL, MongoDB, RabbitMQ y Keycloak"
+     "pantalla": "El stack: Java 21 y Spring Boot, en Docker"
     },
     {
      "inicio": 120.14,
@@ -141,7 +141,7 @@
      "inicio": 176.82,
      "dur": 11,
      "dice": "Y cada servicio guarda sus datos en su propia base: Donaciones, Incentivos y Notificaciones en PostgreSQL, y Logística en MongoDB.",
-     "pantalla": "Una base por servicio: tres en PostgreSQL, Logística en MongoDB"
+     "pantalla": "Tres bases en PostgreSQL y Logística en MongoDB"
     },
     {
      "inicio": 187.5,
@@ -1089,7 +1089,7 @@
      "inicio": 71.86,
      "dur": 9,
      "dice": "Quedó a medias: en varios consumidores de mensajes, entre ellos Incentivos, la traza todavía se corta.",
-     "pantalla": "A medias: en algunos consumidores la traza se corta"
+     "pantalla": "A medias: en varios consumidores la traza se corta"
     },
     {
      "inicio": 80.54,
